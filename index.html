@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>MONTER GAME HUB</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Trang chủ"><span class="brand-mark">M<span>G</span></span><span class="brand-name">MONTER<span>GAME</span><small>.COM</small></span></a>
+    <div class="header-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="Tìm kiếm">⌕</button>
+      <button class="icon-btn hamburger" id="menuToggle" aria-label="Mở menu">☰</button>
+    </div>
+  </header>
+
+  <section class="search-panel" id="searchPanel">
+    <input id="searchInput" type="search" placeholder="Tìm tên game..." autocomplete="off">
+  </section>
+
+  <main id="homeView" class="page">
+    <div class="hero">
+      <div>
+        <span class="eyebrow">KHO ỨNG DỤNG & GAME</span>
+        <h1>Khám phá game<br><span>theo cách của bạn.</span></h1>
+        <p>Tổng hợp phiên bản, công cụ và hướng dẫn cài đặt dành cho thiết bị của bạn.</p>
+        <a class="hero-link" href="#games">Khám phá ngay <b>→</b></a>
+      </div>
+      <div class="hero-orb"><span>MG</span><i>✦</i></div>
+    </div>
+
+    <div class="category-tabs" id="categoryTabs">
+      <button class="tab active" data-filter="all">Tất cả</button>
+      <button class="tab" data-filter="ios">iOS</button>
+      <button class="tab" data-filter="android">Android</button>
+      <button class="tab" data-filter="tool">Công cụ</button>
+    </div>
+
+    <div class="section-heading" id="games">
+      <div><span class="eyebrow">THƯ VIỆN</span><h2>Game & ứng dụng nổi bật</h2></div>
+      <span class="muted" id="resultCount">06 mục</span>
+    </div>
+    <div class="game-grid" id="gameGrid"></div>
+
+    <section class="info-strip">
+      <div class="info-icon">✦</div>
+      <div><h3>Cần hỗ trợ cài đặt?</h3><p>Xem hướng dẫn chi tiết hoặc liên hệ đội ngũ hỗ trợ.</p></div>
+      <a href="#support">Trợ giúp <span>→</span></a>
+    </section>
+    <footer><b>MONTER GAME HUB</b><span>© 2026 · Nội dung được cập nhật thường xuyên</span></footer>
+  </main>
+
+  <main id="detailView" class="page detail-page" hidden>
+    <div class="breadcrumb"><a href="#" id="backHome">⌂ Trang chủ</a><span>›</span><span id="crumbCategory">Danh mục</span><span>›</span><b id="crumbName">Tên game</b></div>
+    <article class="detail-card">
+      <div class="detail-cover" id="detailCover"><span class="cover-tag">GAME HUB</span><div class="cover-art">MG</div></div>
+      <div class="detail-content">
+        <div class="detail-title-row"><div class="app-icon" id="detailIcon">G</div><div><span class="eyebrow">CHI TIẾT ỨNG DỤNG</span><h1 id="detailName">Tên game</h1></div></div>
+        <div class="pills" id="detailPills"></div>
+        <div class="meta-grid">
+          <div class="meta-box"><span>◷</span><div><small>CẬP NHẬT</small><b id="detailDate">30/11/2026</b></div></div>
+          <div class="meta-box"><span>▦</span><div><small>THỂ LOẠI</small><b id="detailCategory">Game iOS</b></div></div>
+        </div>
+        <a class="primary-btn" id="downloadBtn" href="#" target="_blank" rel="noopener">↓ &nbsp; Tải ngay</a>
+        <div class="secondary-actions">
+          <a class="outline-btn" id="keyBtn" href="#" target="_blank" rel="noopener">⚿ &nbsp; Lấy key miễn phí</a>
+          <a class="outline-btn" id="guideBtn" href="#" target="_blank" rel="noopener">▤ &nbsp; Hướng dẫn cài đặt</a>
+        </div>
+        <p class="notice">Vui lòng đọc hướng dẫn trước khi cài đặt. Chỉ tải tệp từ nguồn mà bạn tin tưởng.</p>
+      </div>
+    </article>
+    <section class="description"><span class="eyebrow">THÔNG TIN</span><h2>Giới thiệu</h2><p id="detailDescription"></p></section>
+  </main>
+
+  <nav class="bottom-nav">
+    <a class="nav-item active" href="#" data-nav="home"><span>⌂</span><small>Trang chủ</small></a>
+    <a class="nav-item" href="#support" data-nav="contact"><span>◌</span><small>Liên hệ</small></a>
+    <a class="nav-feature" href="#games" data-nav="featured"><span>▤</span></a>
+    <a class="nav-item" href="#keys" data-nav="keys"><span>⚿</span><small>Shop key</small></a>
+    <a class="nav-item" href="#categories" data-nav="categories"><span>▦</span><small>Danh mục</small></a>
+  </nav>
+
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="drawer" id="drawer">
+    <div class="drawer-head"><b>Danh mục</b><button id="closeDrawer">✕</button></div>
+    <button data-filter="all">Tất cả nội dung</button><button data-filter="ios">Game iOS</button><button data-filter="android">Game Android</button><button data-filter="tool">Công cụ & tiện ích</button>
+    <div class="drawer-note">MONTER GAME HUB <small>Phiên bản giao diện 1.0</small></div>
+  </aside>
+  <script src="script.js"></script>
+</body>
+</html>
