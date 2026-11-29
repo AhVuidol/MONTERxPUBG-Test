@@ -1,0 +1,21 @@
+MONTER GAME HUB - ASSET SOURCES
+
+The site HTML references the original asset files from the public repository:
+https://github.com/AhVuidol/MONTERxPUBG/tree/main/assets
+
+Image folder:
+https://github.com/AhVuidol/MONTERxPUBG/tree/main/assets/images
+
+Logo folder:
+https://github.com/AhVuidol/MONTERxPUBG/tree/main/assets/logo
+
+Music folder:
+https://github.com/AhVuidol/MONTERxPUBG/tree/main/assets/music
+
+All existing image/logo/music paths in index.html now point to the exact raw GitHub files.
+The original background track is assets/music/mt8.mp3.
+A floating music toggle has been added; on mobile, playback begins only after the visitor taps the music button or another permitted user action because browsers restrict autoplay.
+
+IMPORTANT:
+This ZIP is configured to load the images and music from the public GitHub repository while online.
+The binary image and MP3 files are not embedded inside this ZIP. Internet access is required for those remote assets to display/play.
