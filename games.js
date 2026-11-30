@@ -15,7 +15,7 @@ window.MONTER_GAMES = [
     "image": "https://raw.githubusercontent.com/AhVuidol/MONTERxPUBG/main/assets/images/pubg-dracula.PNG",
     "cover": "",
     "icon": "",
-    "status": "ĐÃ UPDATE",
+    "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
       {
         "label": "Link Trực Tiếp",
@@ -43,7 +43,7 @@ window.MONTER_GAMES = [
     "image": "https://raw.githubusercontent.com/AhVuidol/MONTERxPUBG/main/assets/images/pubg-luxury.PNG",
     "cover": "",
     "icon": "",
-    "status": "ĐÃ UPDATE",
+    "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
       {
         "label": "Link Trực Tiếp",
@@ -71,7 +71,7 @@ window.MONTER_GAMES = [
     "image": "https://raw.githubusercontent.com/AhVuidol/MONTERxPUBG/main/assets/images/pubg-oasis.PNG",
     "cover": "",
     "icon": "",
-    "status": "ĐÃ UPDATE",
+    "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
       {
         "label": "Link Trực Tiếp",
@@ -99,7 +99,7 @@ window.MONTER_GAMES = [
     "image": "https://raw.githubusercontent.com/AhVuidol/MONTERxPUBG/main/assets/images/pubg-tipa.PNG",
     "cover": "",
     "icon": "",
-    "status": "ĐÃ UPDATE",
+    "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
       {
         "label": "Link TiPa",
@@ -122,7 +122,7 @@ window.MONTER_GAMES = [
     "image": "https://raw.githubusercontent.com/AhVuidol/MONTERxPUBG/main/assets/images/pubg-toolios.PNG",
     "cover": "",
     "icon": "",
-    "status": "ĐÃ UPDATE",
+    "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
       {
         "label": "Link Trực Tiếp",
@@ -150,7 +150,7 @@ window.MONTER_GAMES = [
     "image": "https://raw.githubusercontent.com/AhVuidol/MONTERxPUBG/main/assets/images/pubg-vnhax.JPG",
     "cover": "",
     "icon": "",
-    "status": "ĐÃ UPDATE",
+    "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
       {
         "label": "Link Trực Tiếp",
@@ -178,7 +178,7 @@ window.MONTER_GAMES = [
     "image": "https://raw.githubusercontent.com/AhVuidol/MONTERxPUBG/main/assets/images/pubg-zorov.PNG",
     "cover": "",
     "icon": "",
-    "status": "ĐÃ UPDATE",
+    "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
       {
         "label": "Link Trực Tiếp",
@@ -206,7 +206,7 @@ window.MONTER_GAMES = [
     "image": "https://raw.githubusercontent.com/AhVuidol/MONTERxPUBG/main/assets/images/pubg-timo.PNG",
     "cover": "",
     "icon": "",
-    "status": "ĐÃ UPDATE",
+    "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
       {
         "label": "Link Trực Tiếp",
@@ -234,7 +234,7 @@ window.MONTER_GAMES = [
     "image": "https://raw.githubusercontent.com/AhVuidol/MONTERxPUBG/main/assets/images/pubg-mini.PNG",
     "cover": "",
     "icon": "",
-    "status": "ĐÃ UPDATE",
+    "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
       {
         "label": "Link Trực Tiếp",
@@ -262,7 +262,7 @@ window.MONTER_GAMES = [
     "image": "https://raw.githubusercontent.com/AhVuidol/MONTERxPUBG/main/assets/images/pubg-kingmod.jpg",
     "cover": "",
     "icon": "",
-    "status": "ĐÃ UPDATE",
+    "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
       {
         "label": "Link Trực Tiếp",
@@ -290,7 +290,7 @@ window.MONTER_GAMES = [
     "image": "assets/images/pubg-good.PNG",
     "cover": "assets/images/pubg-good.PNG",
     "icon": "",
-    "status": "ĐÃ UPDATE",
+    "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
       {
         "label": "Link Trực Tiếp",
@@ -323,7 +323,7 @@ window.MONTER_GAMES = [
     "image": "https://raw.githubusercontent.com/AhVuidol/MONTERxPUBG/main/assets/images/pubg-red.PNG",
     "cover": "",
     "icon": "",
-    "status": "ĐÃ UPDATE",
+    "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
       {
         "label": "Apk Red 64Bit",
@@ -346,7 +346,7 @@ window.MONTER_GAMES = [
     "image": "https://raw.githubusercontent.com/AhVuidol/MONTERxPUBG/main/assets/images/pubg-java.PNG",
     "cover": "",
     "icon": "",
-    "status": "ĐÃ UPDATE",
+    "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
       {
         "label": "Apk Java 64Bit",
@@ -369,7 +369,7 @@ window.MONTER_GAMES = [
     "image": "https://raw.githubusercontent.com/AhVuidol/MONTERxPUBG/main/assets/images/lqm-yoroyong.jpg",
     "cover": "",
     "icon": "",
-    "status": "ĐÃ UPDATE",
+    "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
       {
         "label": "Link Trực Tiếp",
@@ -397,7 +397,7 @@ window.MONTER_GAMES = [
     "image": "https://raw.githubusercontent.com/AhVuidol/MONTERxPUBG/main/assets/images/lqm-zoro.jpg",
     "cover": "",
     "icon": "",
-    "status": "ĐÃ UPDATE",
+    "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
       {
         "label": "Link Trực Tiếp",
@@ -425,7 +425,7 @@ window.MONTER_GAMES = [
     "image": "https://raw.githubusercontent.com/AhVuidol/MONTERxPUBG/main/assets/images/lqm-zorochaptoesp.PNG",
     "cover": "",
     "icon": "",
-    "status": "ĐÃ UPDATE",
+    "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
       {
         "label": "Link Trực Tiếp",
@@ -458,7 +458,7 @@ window.MONTER_GAMES = [
     "image": "assets/images/lqm-apkct.PNG",
     "cover": "",
     "icon": "",
-    "status": "ĐÃ UPDATE",
+    "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
       {
         "label": "Link Trực Tiếp",
@@ -481,7 +481,7 @@ window.MONTER_GAMES = [
     "image": "https://raw.githubusercontent.com/AhVuidol/MONTERxPUBG/main/assets/images/freefire-proxy.PNG",
     "cover": "",
     "icon": "",
-    "status": "ĐÃ UPDATE",
+    "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
       {
         "label": "Link Trực Tiếp",
@@ -504,7 +504,7 @@ window.MONTER_GAMES = [
     "image": "https://raw.githubusercontent.com/AhVuidol/MONTERxPUBG/main/assets/images/freefire-gamegoc.PNG",
     "cover": "",
     "icon": "",
-    "status": "ĐÃ UPDATE",
+    "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
       {
         "label": "Link Trực Tiếp",
@@ -532,7 +532,7 @@ window.MONTER_GAMES = [
     "image": "https://raw.githubusercontent.com/AhVuidol/MONTERxPUBG/main/assets/images/playtogether-ios.PNG",
     "cover": "",
     "icon": "",
-    "status": "ĐÃ UPDATE",
+    "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
       {
         "label": "Link Trực Tiếp",
@@ -560,7 +560,7 @@ window.MONTER_GAMES = [
     "image": "https://raw.githubusercontent.com/AhVuidol/MONTERxPUBG/main/assets/images/deltaforce-ios.PNG",
     "cover": "",
     "icon": "",
-    "status": "ĐÃ UPDATE",
+    "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
       {
         "label": "Link Trực Tiếp",
@@ -588,7 +588,7 @@ window.MONTER_GAMES = [
     "image": "https://raw.githubusercontent.com/AhVuidol/MONTERxPUBG/main/assets/images/lmtcvip-ios.PNG",
     "cover": "",
     "icon": "",
-    "status": "ĐÃ UPDATE",
+    "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
       {
         "label": "Link Trực Tiếp",
@@ -616,7 +616,7 @@ window.MONTER_GAMES = [
     "image": "https://raw.githubusercontent.com/AhVuidol/MONTERxPUBG/main/assets/images/fcmobile-ios.JPG",
     "cover": "",
     "icon": "",
-    "status": "ĐÃ UPDATE",
+    "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
       {
         "label": "Link Trực Tiếp",
@@ -644,7 +644,7 @@ window.MONTER_GAMES = [
     "image": "https://raw.githubusercontent.com/AhVuidol/MONTERxPUBG/main/assets/images/valorant-ios.JPG",
     "cover": "",
     "icon": "",
-    "status": "ĐÃ UPDATE",
+    "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
       {
         "label": "Link Trực Tiếp",
