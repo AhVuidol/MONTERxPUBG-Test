@@ -141,8 +141,8 @@ document.querySelectorAll(".install,.key,.ipa,.apk64,.apk32,.tipa,.allgame,.adrf
             downloadTitle.innerHTML="LINK TRỰC TIẾP";
 
             downloadMessage.innerHTML=`
-            Link Trực Tiếp Bị Thu Hồi CC<br><br>
-            Hãy Chuyển Qua Cài iPA
+            Nếu Link Trực Tiếp Bị Thu Hồi CC<br><br>
+            Thì Hãy Chuyển Qua Cài iPA
             `;
 
         }
@@ -163,8 +163,8 @@ document.querySelectorAll(".install,.key,.ipa,.apk64,.apk32,.tipa,.allgame,.adrf
             downloadTitle.innerHTML="LINK IPA";
 
             downloadMessage.innerHTML=`
-            CÀI ĐÚNG iPA GAME<br><br>
-            Và Lấy Đúng Key Của Game
+            Ai Có CC Esign<br><br>
+            Thì Cài iPA Cho Tiện
             `;
 
         }
