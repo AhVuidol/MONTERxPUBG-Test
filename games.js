@@ -286,7 +286,7 @@ window.MONTER_GAMES = [
     "category": "pubg",
     "group": "",
     "name": "Hack Pubg Good Team 4.7",
-    "description": "Lưu Ý : Đến Chỗ Vượt Key Chọn Cái Nào Có [ PUBG GOOD ] Link Trực Tiếp Lấy Key Link iPA",
+    "description": "Lưu Ý : Đến Chỗ Vượt Key Chọn Cái Nào Có [ PUBG GOOD ]",
     "image": "assets/images/pubg-good.PNG",
     "cover": "assets/images/pubg-good.PNG",
     "icon": "",
