@@ -477,7 +477,7 @@ window.MONTER_GAMES = [
     "category": "freefire",
     "group": "",
     "name": "Hack Free Fire Max innova Proxy",
-    "description": "Lưu Ý : Đến Chỗ Vượt Key Chọn Cái Nào Có [ FREE FIRE MAX INNOVA ] Link Trực Tiếp Lấy Key",
+    "description": "Lưu Ý : Đến Chỗ Vượt Key Chọn Cái Nào Có [ FREE FIRE MAX INNOVA ]",
     "image": "https://raw.githubusercontent.com/AhVuidol/MONTERxPUBG/main/assets/images/freefire-proxy.PNG",
     "cover": "",
     "icon": "",
