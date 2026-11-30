@@ -612,7 +612,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const keyLink = document.createElement("a");
       keyLink.href = key.href;
       keyLink.className = "detail-key-link";
-      keyLink.textContent = "⚿  Lấy key miễn phí";
+      keyLink.textContent = "Lấy Key Free";
       keyLink.addEventListener("click", event => {
         event.preventDefault();
         key.click();
