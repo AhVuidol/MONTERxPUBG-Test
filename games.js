@@ -556,7 +556,7 @@ window.MONTER_GAMES = [
     "category": "deltaforce",
     "group": "",
     "name": "Hack Delta Force",
-    "description": "Hỗ Trợ : iOS 17.0 - 18.7.1\n    Lưu Ý : Only Esp , Hạn Chế Dùng AimBot",
+    "description": "Chưa Có Link Trực Tiếp\n    Hỗ Trợ : iOS 17.0 - 18.7.1\n    Lưu Ý : Only Esp , Hạn Chế Dùng AimBot",
     "image": "https://raw.githubusercontent.com/AhVuidol/MONTERxPUBG/main/assets/images/deltaforce-ios.PNG",
     "cover": "",
     "icon": "",
@@ -640,7 +640,7 @@ window.MONTER_GAMES = [
     "category": "valorant",
     "group": "",
     "name": "Hack Valorant Mobile",
-    "description": "Lưu Ý : Nhớ Bật Nhà Phát Triển\n    Có Mod Skin Full\n    Lưu Ý : Chơi An Toàn",
+    "description": "Chưa Có Link Trực Tiếp\n    Lưu Ý : Nhớ Bật Nhà Phát Triển\n    Có Mod Skin Full\n    Lưu Ý : Chơi An Toàn",
     "image": "https://raw.githubusercontent.com/AhVuidol/MONTERxPUBG/main/assets/images/valorant-ios.JPG",
     "cover": "",
     "icon": "",
@@ -648,7 +648,7 @@ window.MONTER_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "Chỉ Có iPA",
+        "url": "",
         "className": "install"
       },
       {
@@ -668,7 +668,7 @@ window.MONTER_GAMES = [
     "category": "deltaforce",
     "group": "",
     "name": "Hack Delta Force Tipa",
-    "description": "Lưu Ý : Nếu Sử Dụng Mod Kernel Thì Phải JB Dopamine Roôthide\n    Chơi An Toàn Nhé",
+    "description": "Lưu Ý : Nếu Sử Dụng Mod Kernel Thì Phải JB Dopamine Roothide\n    Chơi An Toàn Nhé",
     "image": "assets/images/delta-tipa.jpg",
     "cover": "assets/images/delta-tipa.jpg",
     "icon": "",
