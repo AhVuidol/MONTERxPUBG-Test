@@ -450,8 +450,8 @@ window.MONTER_GAMES = [
     "group": "",
     "name": "Hack Liên Quân ZoRo",
     "description": "Lưu Ý : Đến Chỗ Vượt Key Chọn Cái Nào Có [ ZORO 3105 ]\n    Bản Này Chơi Trên Game Gốc",
-    "image": "https://raw.githubusercontent.com/AhVuidol/MONTERxPUBG/main/assets/images/lienquan-gamegoc.PNG",
-    "cover": "",
+    "image": "assets/images/lienquan-gamegoc.PNG",
+    "cover": "assets/images/lienquan-gamegoc.PNG",
     "icon": "",
     "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
