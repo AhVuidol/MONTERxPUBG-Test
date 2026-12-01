@@ -445,6 +445,29 @@ window.MONTER_GAMES = [
     ]
   },
   {
+    "type": "game",
+    "category": "lqm",
+    "group": "",
+    "name": "Hack Liên Quân ZoRo",
+    "description": "Lưu Ý : Đến Chỗ Vượt Key Chọn Cái Nào Có [ ZORO 3105 ]\n    Bản Này Chơi Trên Game Gốc",
+    "image": "https://raw.githubusercontent.com/AhVuidol/MONTERxPUBG/main/assets/images/lienquan-gamegoc.PNG",
+    "cover": "",
+    "icon": "",
+    "status": "ĐANG HOẠT ĐỘNG",
+    "buttons": [
+      {
+        "label": "Link iPA",
+        "url": "https://appinstall.cloud/package-cache/fepmtcke5555/ei5fmle-f4128-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
+        "className": "ipa"
+      },
+      {
+        "label": "Lấy Key",
+        "url": "https://link4sub.com/3pv7jpyh",
+        "className": "key"
+      }
+    ]
+  },
+  {
     "type": "heading",
     "category": "lqm",
     "title": "HACK LIÊN QUÂN Android"
