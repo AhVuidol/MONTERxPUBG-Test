@@ -648,7 +648,7 @@ window.MONTER_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "",
+        "url": "Chỉ Có iPA",
         "className": "install"
       },
       {
