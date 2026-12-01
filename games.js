@@ -597,7 +597,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://link4sub.com/j3xuvcgb",
+        "url": "https://link4sub.com/3pv7jpyh",
         "className": "key"
       },
       {
