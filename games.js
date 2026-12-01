@@ -394,8 +394,8 @@ window.MONTER_GAMES = [
     "group": "",
     "name": "Hack Liên Quân ZoRo ViP",
     "description": "Lưu Ý : Đến Chỗ Vượt Key Chọn Cái Nào Có [ ZoRo ViP ViP ]",
-    "image": "https://raw.githubusercontent.com/AhVuidol/MONTERxPUBG/main/assets/images/lqm-zoro.jpg",
-    "cover": "",
+    "image": "assets/images/lienquan-zorovip.JPG",
+    "cover": "assets/images/lienquan-zorovip.JPG",
     "icon": "",
     "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
