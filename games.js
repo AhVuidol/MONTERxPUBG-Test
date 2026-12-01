@@ -648,17 +648,17 @@ window.MONTER_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fvnadoknl1111.plist%3Fv%3D515f2d982298ab4f",
+        "url": "",
         "className": "install"
       },
       {
         "label": "Lấy Key",
-        "url": "https://link4sub.com/jcjgaqpu",
+        "url": "https://link4sub.com/3pv7jpyh",
         "className": "key"
       },
       {
         "label": "Link iPA",
-        "url": "https://appinstall.cloud/package-cache/vnadoknl1111/l1sq3g2-f3693-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
+        "url": "https://appinstall.cloud/package-cache/da1czekh4444/ra2d7pf-f4131-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
         "className": "ipa"
       }
     ]
