@@ -556,7 +556,7 @@ window.MONTER_GAMES = [
     "category": "deltaforce",
     "group": "",
     "name": "Hack Delta Force",
-    "description": "Lưu Ý : Nhớ Bật Nhà Phát Triển",
+    "description": "Hỗ Trợ : iOS 17.0 - 18.7.1\n    Lưu Ý : Only Esp , Hạn Chế Dùng AimBot",
     "image": "https://raw.githubusercontent.com/AhVuidol/MONTERxPUBG/main/assets/images/deltaforce-ios.PNG",
     "cover": "",
     "icon": "",
@@ -564,7 +564,7 @@ window.MONTER_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fxk5wme988888.plist%3Fv%3Dad482a0ecc5a358a",
+        "url": "",
         "className": "install"
       },
       {
@@ -574,7 +574,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Link iPA",
-        "url": "https://appinstall.cloud/package-cache/xk5wme988888/rzrxp54-f3629-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
+        "url": "https://t.me/flashmodpubgios/795",
         "className": "ipa"
       }
     ]
@@ -640,7 +640,7 @@ window.MONTER_GAMES = [
     "category": "valorant",
     "group": "",
     "name": "Hack Valorant Mobile",
-    "description": "Lưu Ý : Nhớ Bật Nhà Phát Triển Lên",
+    "description": "Lưu Ý : Nhớ Bật Nhà Phát Triển\n    Có Mod Skin Full\n    Lưu Ý : Chơi An Toàn",
     "image": "https://raw.githubusercontent.com/AhVuidol/MONTERxPUBG/main/assets/images/valorant-ios.JPG",
     "cover": "",
     "icon": "",
@@ -668,7 +668,7 @@ window.MONTER_GAMES = [
     "category": "deltaforce",
     "group": "",
     "name": "Hack Delta Force Tipa",
-    "description": "Tải bản Tipa và lấy Key để sử dụng.",
+    "description": "Lưu Ý : Nếu Sử Dụng Mod Kernel Thì Phải JB Dopamine Roôthide\n    Chơi An Toàn Nhé",
     "image": "assets/images/delta-tipa.jpg",
     "cover": "assets/images/delta-tipa.jpg",
     "icon": "",
@@ -691,7 +691,7 @@ window.MONTER_GAMES = [
     "category": "valorant",
     "group": "",
     "name": "Hack Valorant Tipa",
-    "description": "Tải bản Tipa và lấy Key để sử dụng.",
+    "description": "Lưu Ý : Only Esp\n    Không Bật Thêm Chức Năng Khác , Nếu Không Cần Thiết",
     "image": "assets/images/valorant-tipa.jpg",
     "cover": "assets/images/valorant-tipa.jpg",
     "icon": "",
