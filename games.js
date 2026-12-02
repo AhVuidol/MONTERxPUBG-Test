@@ -577,7 +577,7 @@ window.MONTER_GAMES = [
     "buttons": [
       {
         "label": "Link iPA",
-        "url": "https://t.me/flashmodpubgios/795",
+        "url": "https://t.me/flashmodpubgios/798",
         "className": "ipa"
       },
       {
@@ -679,7 +679,7 @@ window.MONTER_GAMES = [
     "buttons": [
       {
         "label": "Link Tipa",
-        "url": "https://t.me/flashmodpubgios/796",
+        "url": "https://t.me/flashmodpubgios/799",
         "className": "tipa"
       },
       {
