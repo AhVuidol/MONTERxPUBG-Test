@@ -444,7 +444,7 @@ window.MONTER_GAMES = [
     "category": "lqm",
     "group": "",
     "name": "Hack Liên Quân ZoRo",
-    "description": "Lưu Ý : Đến Chỗ Vượt Key Chọn Cái Nào Có [ ZORO 3105 ]\n    Bản Này Chơi Trên Game Gốc",
+    "description": "Lưu Ý : Đến Chỗ Vượt Key Chọn Cái Nào Có [ ZORO 3105 ]\n    Bản Này Chơi Ngon\n    Bản Này Chơi Trên Game Gốc",
     "image": "assets/images/lienquan-gamegoc.PNG",
     "cover": "assets/images/lienquan-gamegoc.PNG",
     "icon": "",
@@ -452,7 +452,7 @@ window.MONTER_GAMES = [
     "buttons": [
       {
         "label": "Link iPA",
-        "url": "https://appinstall.cloud/package-cache/fepmtcke5555/ei5fmle-f4128-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
+        "url": "https://appinstall.cloud/package-cache/fepmtcke5555/yvuxzmw-f4143-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
         "className": "ipa"
       },
       {
