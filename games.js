@@ -271,7 +271,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Link iPA",
-        "url": "https://appinstall.cloud/package-cache/vk5yuwyh0000/vqnsq4v-f4008-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
+        "url": "https://appinstall.cloud/package-cache/17xw5r3p5555/113pavj-f3999-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
         "className": "ipa"
       }
     ]
@@ -504,6 +504,29 @@ window.MONTER_GAMES = [
       {
         "label": "Link Trực Tiếp",
         "url": "https://180.93.33.219:8811/XuMod/",
+        "className": "install"
+      },
+      {
+        "label": "Lấy Key",
+        "url": "https://link4sub.com/3pv7jpyh",
+        "className": "key"
+      }
+    ]
+  },
+  {
+     "type": "game",
+    "category": "freefire",
+    "group": "",
+    "name": "Hack Free Fire Proxy",
+    "description": "Lưu Ý : Đến Chỗ Vượt Key Chọn Cái Nào Có [ XÙ PROXY ]",
+    "image": "assets/images/freefore-proxy.PNG",
+    "cover": "assets/images/freefore-proxy.PNG",
+    "icon": "",
+    "status": "ĐANG HOẠT ĐỘNG",
+    "buttons": [
+      {
+        "label": "Link Trực Tiếp",
+        "url": "http://180.93.33.219:4002/mizze/",
         "className": "install"
       },
       {
