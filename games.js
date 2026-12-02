@@ -501,8 +501,8 @@ window.MONTER_GAMES = [
     "group": "",
     "name": "Hack Free Fire Max innova Proxy",
     "description": "Lưu Ý : Đến Chỗ Vượt Key Chọn Cái Nào Có [ FREE FIRE MAX INNOVA ]",
-    "image": "https://raw.githubusercontent.com/AhVuidol/MONTERxPUBG/main/assets/images/freefire-proxy.PNG",
-    "cover": "",
+    "image": "assets/images/freefore-proxy.PNG",
+    "cover": "assets/images/freefore-proxy.PNG",
     "icon": "",
     "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
@@ -608,8 +608,8 @@ window.MONTER_GAMES = [
     "group": "",
     "name": "Hack Liên Minh Tốc Chiến Vip",
     "description": "Bản Này Full Chức Năng",
-    "image": "https://raw.githubusercontent.com/AhVuidol/MONTERxPUBG/main/assets/images/lmtcvip-ios.PNG",
-    "cover": "",
+    "image": "assets/images/lmtc-vip.PNG",
+    "cover": "assets/images/lmtc-vip.PNG",
     "icon": "",
     "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
