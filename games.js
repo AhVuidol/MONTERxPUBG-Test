@@ -519,8 +519,8 @@ window.MONTER_GAMES = [
     "group": "",
     "name": "Hack Free Fire Proxy",
     "description": "Lưu Ý : Đến Chỗ Vượt Key Chọn Cái Nào Có [ XÙ PROXY ]",
-    "image": "assets/images/freefore-proxy.PNG",
-    "cover": "assets/images/freefore-proxy.PNG",
+    "image": "",
+    "cover": "",
     "icon": "",
     "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
