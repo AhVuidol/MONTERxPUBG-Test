@@ -125,19 +125,14 @@ window.MONTER_GAMES = [
     "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
       {
-        "label": "Link Trực Tiếp",
-        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fatetcy600000.plist%3Fv%3D8414e978b82a8785",
-        "className": "install"
+        "label": "Link iPA",
+        "url": "https://appinstall.cloud/package-cache/atetcy600000/dc11jjy-f4139-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
+        "className": "ipa"
       },
       {
         "label": "Lấy Key",
         "url": "https://link4sub.com/3pv7jpyh",
         "className": "key"
-      },
-      {
-        "label": "Link iPA",
-        "url": "https://appinstall.cloud/package-cache/atetcy600000/1f6rj4z-f4103-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
-        "className": "ipa"
       }
     ]
   },
@@ -530,19 +525,14 @@ window.MONTER_GAMES = [
     "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
       {
-        "label": "Link Trực Tiếp",
-        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fiixa99l33333.plist%3Fv%3D85bff815e8fed391",
-        "className": "install"
+        "label": "Link iPA",
+        "url": "https://appinstall.cloud/package-cache/iixa99l33333/a1kjxep-f4140-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
+        "className": "ipa"
       },
       {
         "label": "Lấy Key",
         "url": "https://link4sub.com/3pv7jpyh",
         "className": "key"
-      },
-      {
-        "label": "Link iPA",
-        "url": "https://appinstall.cloud/package-cache/iixa99l33333/bqmcqmb-f4005-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
-        "className": "ipa"
       }
     ]
   },
@@ -579,26 +569,21 @@ window.MONTER_GAMES = [
     "category": "deltaforce",
     "group": "",
     "name": "Hack Delta Force",
-    "description": "Chưa Có Link Trực Tiếp\n    Hỗ Trợ : iOS 17.0 - 18.7.1\n    Lưu Ý : Only Esp , Hạn Chế Dùng AimBot",
+    "description": "Hỗ Trợ : iOS 17.0 - 18.7.1\n    Lưu Ý : Only Esp , Hạn Chế Dùng AimBot",
     "image": "https://raw.githubusercontent.com/AhVuidol/MONTERxPUBG/main/assets/images/deltaforce-ios.PNG",
     "cover": "",
     "icon": "",
     "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
       {
-        "label": "Link Trực Tiếp",
-        "url": "",
-        "className": "install"
+        "label": "Link iPA",
+        "url": "https://t.me/flashmodpubgios/795",
+        "className": "ipa"
       },
       {
         "label": "Lấy Key",
         "url": "https://link4sub.com/rw3723wq",
         "className": "key"
-      },
-      {
-        "label": "Link iPA",
-        "url": "https://t.me/flashmodpubgios/795",
-        "className": "ipa"
       }
     ]
   },
@@ -663,26 +648,21 @@ window.MONTER_GAMES = [
     "category": "valorant",
     "group": "",
     "name": "Hack Valorant Mobile",
-    "description": "Chưa Có Link Trực Tiếp\n    Lưu Ý : Nhớ Bật Nhà Phát Triển\n    Có Mod Skin Full\n    Lưu Ý : Chơi An Toàn",
+    "description": "Lưu Ý : Nhớ Bật Nhà Phát Triển\n    Có Mod Skin Full\n    Lưu Ý : Chơi An Toàn",
     "image": "https://raw.githubusercontent.com/AhVuidol/MONTERxPUBG/main/assets/images/valorant-ios.JPG",
     "cover": "",
     "icon": "",
     "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
       {
-        "label": "Link Trực Tiếp",
-        "url": "",
-        "className": "install"
+        "label": "Link iPA",
+        "url": "https://appinstall.cloud/package-cache/da1czekh4444/ra2d7pf-f4131-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
+        "className": "ipa"
       },
       {
         "label": "Lấy Key",
         "url": "https://link4sub.com/3pv7jpyh",
         "className": "key"
-      },
-      {
-        "label": "Link iPA",
-        "url": "https://appinstall.cloud/package-cache/da1czekh4444/ra2d7pf-f4131-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
-        "className": "ipa"
       }
     ]
   },
