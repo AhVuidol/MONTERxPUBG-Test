@@ -19,7 +19,7 @@ window.MONTER_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Ffmdanift9999.plist%3Fv%3Dd24dc6b73326e55d",
+        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Ffmdanift9999.plist%3Fv%3D6ded625eac1d75f1",
         "className": "install"
       },
       {
@@ -29,7 +29,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Link iPA",
-        "url": "https://appinstall.cloud/package-cache/fmdanift9999/zc3lixo-f4028-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
+        "url": "https://appinstall.cloud/package-cache/fmdanift9999/ew5tonb-f4146-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
         "className": "ipa"
       }
     ]
@@ -47,7 +47,7 @@ window.MONTER_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fhecoiwc02222.plist%3Fv%3Dd1a1a458d3748e2e",
+        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fhecoiwc02222.plist%3Fv%3D1813823cdcbb3f46",
         "className": "install"
       },
       {
@@ -75,7 +75,7 @@ window.MONTER_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fhsd58s5r1111.plist%3Fv%3D3269160326f98807",
+        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fhsd58s5r1111.plist%3Fv%3D7a3c6cde2785d2a3",
         "className": "install"
       },
       {
@@ -85,7 +85,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Link iPA",
-        "url": "https://appinstall.cloud/package-cache/hsd58s5r1111/sgwq8fi-f3921-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
+        "url": "https://appinstall.cloud/package-cache/hsd58s5r1111/wcgangc-f4117-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
         "className": "ipa"
       }
     ]
@@ -149,7 +149,7 @@ window.MONTER_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fjp2tnws33333.plist%3Fv%3D4f66b5c82a2e2086",
+        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fjp2tnws33333.plist%3Fv%3D9a5ce26bdccd4976",
         "className": "install"
       },
       {
@@ -159,7 +159,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Link iPA",
-        "url": "https://appinstall.cloud/package-cache/jp2tnws33333/ykxd8qg-f4031-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
+        "url": "https://appinstall.cloud/package-cache/jp2tnws33333/ftvazod-f4124-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
         "className": "ipa"
       }
     ]
@@ -233,7 +233,7 @@ window.MONTER_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fisefebt91111.plist%3Fv%3Df6a49406f87941f3",
+        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fisefebt91111.plist%3Fv%3D39af02686023e252",
         "className": "install"
       },
       {
@@ -243,7 +243,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Link iPA",
-        "url": "https://appinstall.cloud/package-cache/isefebt91111/htqr9vp-f4032-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
+        "url": "https://appinstall.cloud/package-cache/isefebt91111/4evohaw-f4123-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
         "className": "ipa"
       }
     ]
@@ -289,7 +289,7 @@ window.MONTER_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fhrcqirfd5555.plist%3Fv%3Dc0ed4e602f686e3e",
+        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fhrcqirfd5555.plist%3Fv%3D916dfe68e5b652ae",
         "className": "install"
       },
       {
@@ -299,7 +299,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Link iPA",
-        "url": "https://appinstall.cloud/package-cache/hrcqirfd5555/pptxlct-f4110-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
+        "url": "https://appinstall.cloud/package-cache/hrcqirfd5555/paip9gn-f4115-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
         "className": "ipa"
       }
     ]
@@ -396,7 +396,7 @@ window.MONTER_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2F03vr6eix4444.plist%3Fv%3Db0715d0329298be4",
+        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2F03vr6eix4444.plist%3Fv%3D7d2cbc903f9c0a28",
         "className": "install"
       },
       {
@@ -526,7 +526,7 @@ window.MONTER_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "http://180.93.33.219:4002/mizze/",
+        "url": "http://180.93.33.219:4003/intex/",
         "className": "install"
       },
       {
@@ -572,7 +572,7 @@ window.MONTER_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fiu0ehzi00000.plist%3Fv%3D67944095f8d329cf",
+        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fiu0ehzi00000.plist%3Fv%3Dd64f29aebfb0600c",
         "className": "install"
       },
       {
@@ -582,7 +582,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Link iPA",
-        "url": "https://appinstall.cloud/package-cache/iu0ehzi00000/bgytknt-f4154-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
+        "url": "https://appinstall.cloud/package-cache/iu0ehzi00000/mvr1zmq-f4157-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
         "className": "ipa"
       }
     ]
@@ -623,7 +623,7 @@ window.MONTER_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fqwhb3dp55555.plist%3Fv%3D8bcbb2064f6f89f4",
+        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2F7hs8ctjk2222.plist%3Fv%3D7d0d50b4f63a029c",
         "className": "install"
       },
       {
@@ -633,7 +633,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Link iPA",
-        "url": "https://appinstall.cloud/package-cache/qwhb3dp55555/invp7n4-f4024-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
+        "url": "https://appinstall.cloud/package-cache/7hs8ctjk2222/tiui7nt-f4086-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
         "className": "ipa"
       }
     ]
@@ -651,7 +651,7 @@ window.MONTER_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Ffyhqllhp6666.plist%3Fv%3D325a08c3b144b4f8",
+        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Ffyhqllhp6666.plist%3Fv%3Ddfd6fd3aee75c11f",
         "className": "install"
       },
       {
@@ -661,7 +661,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Link iPA",
-        "url": "https://appinstall.cloud/package-cache/fyhqllhp6666/cxmvydt-f4022-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
+        "url": "https://appinstall.cloud/package-cache/fyhqllhp6666/x6rwnjw-f4158-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
         "className": "ipa"
       }
     ]
