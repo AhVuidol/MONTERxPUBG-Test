@@ -333,8 +333,8 @@ window.MONTER_GAMES = [
     "group": "",
     "name": "Hack Liên Quân Chấp Tố ZoRo Yong",
     "description": "Lưu Ý : Đến Chỗ Vượt Key Chọn Cái Nào Có [ Chấp Tố Map ZoRo Yong ]\nLưu Ý : Không Dùng AimBot\nĐừng Để Dồn Quá Nhiều Phiếu , Phang Chill Chill Cân Tố",
-    "image": "assets/images/lienquan-yoroyong.PNG",
-    "cover": "assets/images/lienquan-yoroyong.PNG",
+    "image": "assets/images/lqm-yoroyong.PNG",
+    "cover": "assets/images/lqm-yoroyong.PNG",
     "icon": "",
     "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
