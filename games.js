@@ -12,8 +12,8 @@ window.MONTER_GAMES = [
     "group": "",
     "name": "Hack Dracula Pro 4.7",
     "description": "Lưu Ý : Bật Nhà Phát Triển iOS Để Mod Skin",
-    "image": "https://raw.githubusercontent.com/AhVuidol/MONTERxPUBG/main/assets/images/pubg-dracula.PNG",
-    "cover": "",
+    "image": "assets/images/pubg-dracula.PNG",
+    "cover": "assets/images/pubg-dracula.PNG",
     "icon": "",
     "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
@@ -40,8 +40,8 @@ window.MONTER_GAMES = [
     "group": "",
     "name": "Hack Pubg Luxury 4.7",
     "description": "Lưu Ý : Máy Yếu Dễ Bị Văng Game\n    Tap 3 Ngón Vào Màn Hình Để Mở Menu",
-    "image": "https://raw.githubusercontent.com/AhVuidol/MONTERxPUBG/main/assets/images/pubg-luxury.PNG",
-    "cover": "",
+    "image": "assets/images/pubg-luxury.PNG",
+    "cover": "assets/images/pubg-luxury.PNG",
     "icon": "",
     "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
@@ -68,8 +68,8 @@ window.MONTER_GAMES = [
     "group": "",
     "name": "Hack Oasis 4.7",
     "description": "Lưu Ý : Nhớ Xem Video HD Nhé",
-    "image": "https://raw.githubusercontent.com/AhVuidol/MONTERxPUBG/main/assets/images/pubg-oasis.PNG",
-    "cover": "",
+    "image": "assets/images/pubg-oasis.PNG",
+    "cover": "assets/images/pubg-oasis.PNG",
     "icon": "",
     "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
@@ -96,8 +96,8 @@ window.MONTER_GAMES = [
     "group": "",
     "name": "Hack Pubg Tipa Anubis 4.7",
     "description": "Lưu Ý : TiPA Cần JB RootHide Nhé",
-    "image": "https://raw.githubusercontent.com/AhVuidol/MONTERxPUBG/main/assets/images/pubg-tipa.PNG",
-    "cover": "",
+    "image": "assets/images/pubg-tipa.PNG",
+    "cover": "assets/images/pubg-tipa.PNG",
     "icon": "",
     "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
@@ -119,8 +119,8 @@ window.MONTER_GAMES = [
     "group": "",
     "name": "Hack Pubg ZoRo DS ViP 4.7",
     "description": "Lưu Ý : Đến Chỗ Vượt Key Chọn Cái Nào Có [ PUBG ZORO DS ]\n    Lưu Ý : Bản Này Chơi Trên Game Gốc Nhé\n    Bước 1 : Tải Game Gốc Về Log Acc\n    Bước 2 : Mở App Hack Lên Chọn Game Pubg , Chọn Chạy Esp Là Hack Tự Nhảy Sang Pubg",
-    "image": "https://raw.githubusercontent.com/AhVuidol/MONTERxPUBG/main/assets/images/pubg-toolios.PNG",
-    "cover": "",
+    "image": "assets/images/pubg-toolios.PNG",
+    "cover": "assets/images/pubg-toolios.PNG",
     "icon": "",
     "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
@@ -142,8 +142,8 @@ window.MONTER_GAMES = [
     "group": "",
     "name": "Hack Pubg VNHAX 4.7",
     "description": "Lưu Ý : Chơi An Toàn",
-    "image": "https://raw.githubusercontent.com/AhVuidol/MONTERxPUBG/main/assets/images/pubg-vnhax.JPG",
-    "cover": "",
+    "image": "assets/images/pubg-vnhax.PNG",
+    "cover": "assets/images/pubg-vnhax.PNG",
     "icon": "",
     "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
@@ -170,8 +170,8 @@ window.MONTER_GAMES = [
     "group": "",
     "name": "Hack Pubg Zoro 4.7",
     "description": "Lưu Ý : Chơi An Toàn",
-    "image": "https://raw.githubusercontent.com/AhVuidol/MONTERxPUBG/main/assets/images/pubg-zorov.PNG",
-    "cover": "",
+    "image": "assets/images/pubg-zorov.PNG",
+    "cover": "assets/images/pubg-zorov.PNG",
     "icon": "",
     "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
@@ -196,38 +196,10 @@ window.MONTER_GAMES = [
     "type": "game",
     "category": "pubg",
     "group": "",
-    "name": "Hack Pubg TiMo 4.7",
-    "description": "Lưu Ý : Chơi Kín Bất Tử",
-    "image": "https://raw.githubusercontent.com/AhVuidol/MONTERxPUBG/main/assets/images/pubg-timo.PNG",
-    "cover": "",
-    "icon": "",
-    "status": "ĐANG HOẠT ĐỘNG",
-    "buttons": [
-      {
-        "label": "Link Trực Tiếp",
-        "url": "https://ipa.authtool.app/api/install/6afb3e1308cfcbdaa0c1ab56",
-        "className": "install"
-      },
-      {
-        "label": "Lấy Key",
-        "url": "https://link4sub.com/qb97ybjy",
-        "className": "key"
-      },
-      {
-        "label": "Link iPA",
-        "url": "https://is.gd/12mCD9",
-        "className": "ipa"
-      }
-    ]
-  },
-  {
-    "type": "game",
-    "category": "pubg",
-    "group": "",
     "name": "Hack Pubg MiNi 4.7",
     "description": "Lưu Ý : Chơi An Toàn",
-    "image": "https://raw.githubusercontent.com/AhVuidol/MONTERxPUBG/main/assets/images/pubg-mini.PNG",
-    "cover": "",
+    "image": "assets/images/pubg-mini.PNG",
+    "cover": "assets/images/pubg-mini.PNG",
     "icon": "",
     "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
@@ -254,8 +226,8 @@ window.MONTER_GAMES = [
     "group": "",
     "name": "Hack Pubg King Mod 4.7",
     "description": "Lưu Ý : Ai Văng Link Trực Tiếp , Thì Cài iPA Chơi Nhé",
-    "image": "https://raw.githubusercontent.com/AhVuidol/MONTERxPUBG/main/assets/images/pubg-kingmod.jpg",
-    "cover": "",
+    "image": "assets/images/pubg-kingmod.JPG",
+    "cover": "assets/images/pubg-kingmod.JPG",
     "icon": "",
     "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
@@ -315,8 +287,8 @@ window.MONTER_GAMES = [
     "group": "HACK PUBG Android",
     "name": "Hack Pubg Red 4.7",
     "description": "Red Update Online Nên Không Cần Xoá Tải Lại",
-    "image": "https://raw.githubusercontent.com/AhVuidol/MONTERxPUBG/main/assets/images/pubg-red.PNG",
-    "cover": "",
+    "image": "assets/images/pubg-red.JPG",
+    "cover": "assets/images/pubg-red.JPG",
     "icon": "",
     "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
@@ -338,8 +310,8 @@ window.MONTER_GAMES = [
     "group": "HACK PUBG Android",
     "name": "Hack Pubg Java 4.7",
     "description": "Java Update Online Nên Không Cần Xoá Tải Lại",
-    "image": "https://raw.githubusercontent.com/AhVuidol/MONTERxPUBG/main/assets/images/pubg-java.PNG",
-    "cover": "",
+    "image": "assets/images/pubg-java.JPG",
+    "cover": "assets/images/pubg-java.JPG",
     "icon": "",
     "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
@@ -361,8 +333,8 @@ window.MONTER_GAMES = [
     "group": "",
     "name": "Hack Liên Quân Chấp Tố ZoRo Yong",
     "description": "Lưu Ý : Đến Chỗ Vượt Key Chọn Cái Nào Có [ Chấp Tố Map ZoRo Yong ]\nLưu Ý : Không Dùng AimBot\nĐừng Để Dồn Quá Nhiều Phiếu , Phang Chill Chill Cân Tố",
-    "image": "https://raw.githubusercontent.com/AhVuidol/MONTERxPUBG/main/assets/images/lqm-yoroyong.jpg",
-    "cover": "",
+    "image": "assets/images/lienquan-gamegoc.PNG",
+    "cover": "assets/images/lienquan-gamegoc.PNG",
     "icon": "",
     "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
