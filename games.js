@@ -97,7 +97,7 @@ window.MONTER_GAMES = [
   },
   {
     "type": "game",
-    "category": "lqm",
+    "category": "pubg",
     "group": "HACK PUBG MOBILE Android",
     "name": "Hack Pubg Mobile Red",
     "description": "Lưu Ý : Red Update Online",
