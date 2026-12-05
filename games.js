@@ -94,8 +94,8 @@ window.MONTER_GAMES = [
     "type": "game",
     "category": "lqm",
     "group": "",
-    "name": "Hack Liên Quân Chấp Tố ZoRo Yong",
-    "description": "Lưu Ý : Đến Chỗ Vượt Key Chọn Cái Nào Có [ Chấp Tố Map ZoRo Yong ]\nLưu Ý : Không Dùng AimBot\nĐừng Để Dồn Quá Nhiều Phiếu , Phang Chill Chill Cân Tố",
+    "name": "Hack Liên Quân Map",
+    "description": "Mod Full Skin SSS",
     "image": "assets/images/lqm-yoroyong.PNG",
     "cover": "assets/images/lqm-yoroyong.PNG",
     "icon": "",
@@ -103,18 +103,13 @@ window.MONTER_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fskbpend38888.plist%3Fv%3Dfe7ee2d420e6aff2",
+        "url": "https://ipas.cc/9n6p1h",
         "className": "install"
       },
       {
         "label": "Lấy Key",
-        "url": "https://link4sub.com/3pv7jpyh",
+        "url": "https://link4sub.com/ymre6ppr",
         "className": "key"
-      },
-      {
-        "label": "Link iPA",
-        "url": "https://appinstall.cloud/package-cache/skbpend38888/7ippq0m-f3489-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
-        "className": "ipa"
       }
     ]
   },
@@ -122,8 +117,8 @@ window.MONTER_GAMES = [
     "type": "game",
     "category": "lqm",
     "group": "",
-    "name": "Hack Liên Quân ZoRo ViP",
-    "description": "Lưu Ý : Đến Chỗ Vượt Key Chọn Cái Nào Có [ ZoRo ViP ViP ]",
+    "name": "Hack Liên Quân Esp",
+    "description": "Lưu Ý : Chấp Tối Đa 12 Phiếu - Ngày\n    Không Được Dồn Quá Nhiều Tố",
     "image": "assets/images/lienquan-zorovip.JPG",
     "cover": "assets/images/lienquan-zorovip.JPG",
     "icon": "",
@@ -131,18 +126,13 @@ window.MONTER_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2F03vr6eix4444.plist%3Fv%3D7d2cbc903f9c0a28",
+        "url": "https://ipas.cc/8g9x1q",
         "className": "install"
       },
       {
         "label": "Lấy Key",
-        "url": "https://link4sub.com/k3u2pmdc",
+        "url": "https://link4sub.com/475ee45a",
         "className": "key"
-      },
-      {
-        "label": "Link iPA",
-        "url": "https://appinstall.cloud/package-cache/03vr6eix4444/vkak8vk-f4044-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
-        "className": "ipa"
       }
     ]
   },
@@ -150,8 +140,8 @@ window.MONTER_GAMES = [
     "type": "game",
     "category": "lqm",
     "group": "",
-    "name": "Hack Liên Quân ZoRo Cân Tố Esp",
-    "description": "Lưu Ý : Đến Chỗ Vượt Key Chọn Cái Nào Có [ Chấp Tố ZoRo ViP ]",
+    "name": "Hack Liên Quân Esp + Map",
+    "description": "Lưu Ý : Đây Là Bản Chơi Kín\n    Full Chức Năng",
     "image": "assets/images/lqm-chaptoesp.PNG",
     "cover": "assets/images/lqm-chaptoesp.PNG",
     "icon": "",
@@ -159,40 +149,12 @@ window.MONTER_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fbuddv1iv4444.plist%3Fv%3D9850fc22953e7464",
+        "url": "https://ipas.cc/o3s3tz",
         "className": "install"
       },
       {
         "label": "Lấy Key",
-        "url": "https://link4sub.com/3pv7jpyh",
-        "className": "key"
-      },
-      {
-        "label": "Link iPA",
-        "url": "https://appinstall.cloud/package-cache/buddv1iv4444/kloeovk-f4029-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
-        "className": "ipa"
-      }
-    ]
-  },
-  {
-    "type": "game",
-    "category": "lqm",
-    "group": "",
-    "name": "Hack Liên Quân ZoRo",
-    "description": "Lưu Ý : Đến Chỗ Vượt Key Chọn Cái Nào Có [ ZORO 3105 ]\n    Bản Này Chơi Ngon\n    Bản Này Chơi Trên Game Gốc",
-    "image": "assets/images/lienquan-gamegoc.PNG",
-    "cover": "assets/images/lienquan-gamegoc.PNG",
-    "icon": "",
-    "status": "ĐANG HOẠT ĐỘNG",
-    "buttons": [
-      {
-        "label": "Link iPA",
-        "url": "https://appinstall.cloud/package-cache/fepmtcke5555/yvuxzmw-f4143-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
-        "className": "ipa"
-      },
-      {
-        "label": "Lấy Key",
-        "url": "https://link4sub.com/3pv7jpyh",
+        "url": "https://link4sub.com/dxjmby7m",
         "className": "key"
       }
     ]
@@ -206,8 +168,8 @@ window.MONTER_GAMES = [
     "type": "game",
     "category": "lqm",
     "group": "HACK LIÊN QUÂN Android",
-    "name": "Hack Liên Quân ZoRo ViP",
-    "description": "Lưu Ý : Đến Chỗ Vượt Key Chọn Cái Nào Có [ ZoRo APK ViP ]",
+    "name": "Hack Liên Quân Chấp Tố",
+    "description": "Lưu Ý : Menu Đầy Đủ Chức Năng",
     "image": "assets/images/lqm-apkct.PNG",
     "cover": "",
     "icon": "",
@@ -215,12 +177,12 @@ window.MONTER_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "https://appinstall.cloud/package-cache/dzbwnq2l9999/jojphtt-f3397-fast.apk?pcv=20260910-direct-cdn-v1&r2p=1",
+        "url": "https://aovcheat.com/APK.xapk",
         "className": "install"
       },
       {
         "label": "Lấy Key",
-        "url": "https://link4sub.com/3pv7jpyh",
+        "url": "https://link4sub.com/4q8jtedr",
         "className": "key"
       }
     ]
