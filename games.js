@@ -101,8 +101,8 @@ window.MONTER_GAMES = [
     "group": "HACK PUBG MOBILE Android",
     "name": "Hack Pubg Mobile Red",
     "description": "Lưu Ý : Red Update Online",
-    "image": "assets/images/pubg-red.PNG",
-    "cover": "assets/images/pubg-red.PNG",
+    "image": "assets/images/pubg-red.JPG",
+    "cover": "assets/images/pubg-red.JPG",
     "icon": "",
     "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
