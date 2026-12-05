@@ -96,8 +96,8 @@ window.MONTER_GAMES = [
     "group": "",
     "name": "Hack Liên Quân Map",
     "description": "Mod Full Skin SSS",
-    "image": "assets/images/lqm-map.PNG",
-    "cover": "assets/images/lqm-map.PNG",
+    "image": "assets/images/lqm-map.JPG",
+    "cover": "assets/images/lqm-map.JPG",
     "icon": "",
     "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
@@ -119,8 +119,8 @@ window.MONTER_GAMES = [
     "group": "",
     "name": "Hack Liên Quân Esp",
     "description": "Lưu Ý : Chấp Tối Đa 12 Phiếu - Ngày\n    Không Được Dồn Quá Nhiều Tố",
-    "image": "assets/images/lqm-esp.PNG",
-    "cover": "assets/images/lqm-esp.PNG",
+    "image": "assets/images/lqm-esp.JPG",
+    "cover": "assets/images/lqm-esp.JPG",
     "icon": "",
     "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
@@ -142,8 +142,8 @@ window.MONTER_GAMES = [
     "group": "",
     "name": "Hack Liên Quân Esp + Map",
     "description": "Lưu Ý : Đây Là Bản Chơi Kín\n    Full Chức Năng",
-    "image": "assets/images/lqm-mapesp.PNG",
-    "cover": "assets/images/lqm-mapesp.PNG",
+    "image": "assets/images/lqm-mapesp.JPG",
+    "cover": "assets/images/lqm-mapesp.JPG",
     "icon": "",
     "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
