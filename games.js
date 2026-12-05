@@ -91,6 +91,34 @@ window.MONTER_GAMES = [
     ]
   },
   {
+    "type": "heading",
+    "category": "pubg",
+    "title": "HACK PUBG MOBILE Android"
+  },
+  {
+    "type": "game",
+    "category": "lqm",
+    "group": "HACK PUBG MOBILE Android",
+    "name": "Hack Pubg Mobile Red",
+    "description": "Lưu Ý : Red Update Online",
+    "image": "assets/images/pubg-red.PNG",
+    "cover": "assets/images/pubg-red.PNG",
+    "icon": "",
+    "status": "ĐANG HOẠT ĐỘNG",
+    "buttons": [
+      {
+        "label": "Link Trực Tiếp",
+        "url": "https://t.me/monterhax/1211",
+        "className": "install"
+      },
+      {
+        "label": "Lấy Key",
+        "url": "https://link4sub.com/c2nh366s",
+        "className": "key"
+           }
+    ]
+  },
+  {
     "type": "game",
     "category": "lqm",
     "group": "",
