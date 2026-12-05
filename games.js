@@ -19,7 +19,7 @@ window.MONTER_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Ffmdanift9999.plist%3Fv%3D6ded625eac1d75f1",
+        "url": "https://appinstall.cloud/install/fmdanift9999",
         "className": "install"
       },
       {
@@ -29,7 +29,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Link iPA",
-        "url": "https://appinstall.cloud/package-cache/fmdanift9999/ew5tonb-f4146-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
+        "url": "https://appinstall.cloud/install/fmdanift9999",
         "className": "ipa"
       }
     ]
@@ -47,7 +47,7 @@ window.MONTER_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fhecoiwc02222.plist%3Fv%3D1813823cdcbb3f46",
+        "url": "https://appinstall.cloud/install/hecoiwc02222",
         "className": "install"
       },
       {
@@ -57,7 +57,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Link iPA",
-        "url": "https://appinstall.cloud/package-cache/hecoiwc02222/3ts7n0k-f4034-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
+        "url": "https://appinstall.cloud/install/hecoiwc02222",
         "className": "ipa"
       }
     ]
@@ -75,7 +75,7 @@ window.MONTER_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Forcghgcr5555.plist%3Fv%3D61dfe10750aa0ce1",
+        "url": "https://appinstall.cloud/install/xkgpdfs44444",
         "className": "install"
       },
       {
@@ -85,7 +85,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Link iPA",
-        "url": "https://appinstall.cloud/package-cache/orcghgcr5555/cqoc9yb-f3796-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
+        "url": "https://appinstall.cloud/install/xkgpdfs44444",
         "className": "ipa"
       }
     ]
