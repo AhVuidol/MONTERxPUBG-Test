@@ -103,7 +103,7 @@ window.MONTER_GAMES = [
     "buttons": [
       {
         "label": "Link TiPa",
-        "url": "https://appinstall.cloud/package-cache/tfb0b2v11111/xrgewul-f4014-fast.tipa?pcv=20260910-direct-cdn-v1&r2p=1",
+        "url": "https://appinstall.cloud/package-cache/tfb0b2v11111/jbwg81c-f4178-fast.tipa?pcv=20260910-direct-cdn-v1&r2p=1",
         "className": "install tipa"
       },
       {
@@ -126,7 +126,7 @@ window.MONTER_GAMES = [
     "buttons": [
       {
         "label": "Link iPA",
-        "url": "https://appinstall.cloud/package-cache/atetcy600000/7jwci5p-f4152-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
+        "url": "https://appinstall.cloud/package-cache/atetcy600000/aleawmj-f4180-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
         "className": "ipa"
       },
       {
@@ -233,7 +233,7 @@ window.MONTER_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2F17xw5r3p5555.plist%3Fv%3Df5956aa6212c7dc1",
+        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2F17xw5r3p5555.plist%3Fv%3D5700cbf5a3ddf866",
         "className": "install"
       },
       {
