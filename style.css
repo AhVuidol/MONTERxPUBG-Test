@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&family=Orbitron:wght@600;700;800&display=swap');
+:root{color-scheme:dark;--bg:#05090d;--panel:#0b1219;--panel2:#0e1921;--cyan:#00e5ff;--cyan2:#00aeca;--text:#effcff;--muted:#8da3ad;--line:rgba(0,229,255,.2);--glow:0 0 28px rgba(0,229,255,.13);font-family:'Be Vietnam Pro',Arial,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;color:var(--text);background:radial-gradient(ellipse at 50% -15%,rgba(0,178,207,.15),transparent 42%),var(--bg);overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+.site-header{height:76px;width:min(1180px,calc(100% - 44px));margin:auto;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(0,229,255,.13)}
+.brand{display:flex;align-items:center;gap:11px;font:800 22px Orbitron,sans-serif;letter-spacing:2px}
+.brand-symbol{position:relative;width:34px;height:34px;display:grid;place-items:center;border:1px solid var(--cyan);color:var(--cyan);font:800 19px Orbitron;border-radius:9px;box-shadow:0 0 15px rgba(0,229,255,.18);isolation:isolate}\n.brand-symbol:before{content:'';position:absolute;inset:-7px;border:1px solid rgba(0,229,255,.58);border-left-color:transparent;border-right-color:rgba(0,229,255,.18);border-radius:50%;animation:logoOrbit 3.2s linear infinite;z-index:-1}\n.brand-symbol:after{content:'';position:absolute;width:6px;height:6px;right:-8px;top:1px;border-radius:50%;background:var(--cyan);box-shadow:0 0 10px 2px var(--cyan);transform-origin:-10px 16px;animation:logoOrbit 3.2s linear infinite}\n@keyframes logoOrbit{to{transform:rotate(360deg)}}
+.header-caption{font:700 10px Orbitron,sans-serif;letter-spacing:2px;color:#7e9aa5}
+.header-caption i,.live-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 10px var(--cyan);margin-left:7px}
+main{width:min(1180px,calc(100% - 44px));margin:auto}
+.hero-banner{position:relative;min-height:290px;margin:28px 0 22px;padding:42px 54px;display:flex;align-items:center;justify-content:space-between;overflow:hidden;border:1px solid rgba(0,229,255,.32);border-radius:22px;background:linear-gradient(105deg,#07131b 0%,#071018 48%,#06202a 100%);box-shadow:0 0 34px rgba(0,229,255,.12),inset 0 0 45px rgba(0,229,255,.035)}
+.banner-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(0,229,255,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(0,229,255,.055) 1px,transparent 1px);background-size:34px 34px;mask-image:linear-gradient(90deg,black,transparent 85%);opacity:.55}
+.banner-glow{position:absolute;width:420px;height:320px;right:12%;top:-110px;background:rgba(0,229,255,.2);filter:blur(95px);border-radius:50%}
+.banner-copy{position:relative;z-index:2}
+.banner-kicker{display:flex;align-items:center;gap:10px;color:#7cefff;font:700 10px Orbitron,sans-serif;letter-spacing:2.5px}
+.banner-kicker i{width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 12px var(--cyan)}
+.banner-wordmark{margin:16px 0 9px;font:900 clamp(42px,7vw,76px)/.98 Orbitron,sans-serif;letter-spacing:1px;text-shadow:0 0 28px rgba(0,229,255,.22)}
+.banner-wordmark span{color:var(--cyan)}
+.banner-subtitle{font:800 clamp(13px,2vw,18px) 'Be Vietnam Pro',sans-serif;letter-spacing:2px}
+.banner-subtitle b{color:var(--cyan);padding:0 8px}
+.banner-caption{margin-top:17px;color:#8ba8b3;font:700 9px Orbitron,sans-serif;letter-spacing:2px}
+.banner-caption span{color:var(--cyan);padding:0 7px}
+.banner-art{position:relative;z-index:1;width:230px;height:210px;margin-right:5%;display:grid;place-items:center;flex:0 0 auto}
+.banner-core{width:112px;height:112px;display:grid;place-items:center;border:1px solid rgba(0,229,255,.72);border-radius:28px;transform:rotate(45deg);background:linear-gradient(145deg,rgba(0,229,255,.16),rgba(4,13,20,.88));box-shadow:0 0 32px rgba(0,229,255,.22),inset 0 0 25px rgba(0,229,255,.12);color:var(--cyan);font:900 58px Orbitron,sans-serif;text-shadow:0 0 20px var(--cyan)}
+.banner-core::first-letter{transform:rotate(-45deg)}
+.banner-orbit{position:absolute;width:190px;height:190px;border:1px solid rgba(0,229,255,.24);border-radius:50%;transform:rotate(-25deg) scaleY(.55)}
+.orbit-one{animation:bannerSpin 12s linear infinite}
+.orbit-two{width:215px;height:215px;border-style:dashed;border-color:rgba(0,229,255,.38);transform:rotate(55deg) scaleY(.48);animation:bannerSpin 17s linear infinite reverse}
+.banner-chip{position:absolute;padding:7px 10px;border:1px solid rgba(0,229,255,.28);border-radius:5px;background:rgba(3,13,19,.82);color:#a9f5ff;font:700 8px Orbitron,sans-serif;letter-spacing:1px;box-shadow:0 0 15px rgba(0,229,255,.08)}
+.chip-top{top:8px;right:-8px}.chip-bottom{bottom:8px;left:-10px}
+.banner-edge{position:absolute;right:0;top:0;width:5px;height:100%;background:linear-gradient(transparent,var(--cyan),transparent);box-shadow:0 0 18px var(--cyan);opacity:.8}
+@keyframes bannerSpin{to{rotate:360deg}}
+.game-tabs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 34px}
+.game-tab{min-height:66px;display:flex;align-items:center;gap:16px;padding:0 22px;border:1px solid rgba(130,160,170,.16);border-radius:13px;background:#091119;color:#9bb0b8;text-align:left;cursor:pointer;transition:.2s}
+.game-tab:hover,.game-tab.active{border-color:var(--cyan);background:linear-gradient(100deg,rgba(0,229,255,.13),rgba(0,229,255,.025));color:#fff;box-shadow:0 0 22px rgba(0,229,255,.09)}
+.tab-index{font:700 11px Orbitron;color:var(--cyan);opacity:.8}
+.tab-name{font:700 13px Orbitron,sans-serif;letter-spacing:1.3px;flex:1}
+.tab-arrow{font-size:19px;color:var(--cyan)}
+.game-section{display:none;animation:fadeIn .25s ease}
+.game-section.active{display:block}
+@keyframes fadeIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+.section-heading{display:flex;align-items:end;justify-content:space-between;margin:0 0 17px}
+.section-heading h2{margin:7px 0 0;font:800 clamp(24px,4vw,32px) Orbitron,sans-serif;letter-spacing:1px}
+.section-heading h2 span{color:var(--cyan)}
+.section-count{padding:7px 11px;border:1px solid var(--line);border-radius:7px;color:var(--cyan);font:700 10px Orbitron}
+.game-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.game-subheading{grid-column:1/-1;margin:14px 0 0;padding:13px 15px;border-left:3px solid var(--cyan);background:rgba(0,229,255,.055);font:700 12px Orbitron,sans-serif;letter-spacing:1px;color:#d8faff}
+.game-card{min-width:0;display:grid;grid-template-columns:128px minmax(0,1fr);gap:15px;padding:14px;border:1px solid rgba(0,229,255,.15);border-radius:15px;background:linear-gradient(145deg,rgba(13,25,34,.98),rgba(7,13,19,.98));transition:border-color .2s,transform .2s,box-shadow .2s}
+.game-card:hover{transform:translateY(-2px);border-color:rgba(0,229,255,.5);box-shadow:var(--glow)}
+.image-box{position:relative;width:128px;aspect-ratio:1/1;overflow:hidden;border-radius:11px;border:1px solid rgba(0,229,255,.2);background:linear-gradient(135deg,#10232d,#071017)}
+.image-box img{display:block;width:100%;height:100%;object-fit:cover}
+.image-box.image-missing:after{content:"MONTER";position:absolute;inset:0;display:grid;place-items:center;color:rgba(0,229,255,.5);font:700 14px Orbitron}
+.game-card-body{min-width:0;display:flex;flex-direction:column;justify-content:center}
+.game-title-row{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
+.game-card h3{margin:0;color:#f1fcff;font-size:15px;line-height:1.45;font-weight:800}
+.status{flex:none;padding:4px 7px;border:1px solid rgba(0,229,255,.22);border-radius:5px;color:var(--cyan);font-size:8px;font-weight:700;white-space:nowrap}
+.game-description{margin:8px 0 12px;color:#8fa5ae;font-size:11px;line-height:1.65;white-space:pre-line}
+.buttons{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:auto}
+.buttons a{min-height:39px;display:flex;align-items:center;justify-content:center;padding:8px 7px;border:1px solid var(--cyan);border-radius:8px;background:rgba(0,229,255,.1);color:#dffcff;font-size:11px;font-weight:800;text-align:center;transition:.2s}
+.buttons a:after{content:"↗";margin-left:7px;color:var(--cyan)}
+.buttons a:hover{background:var(--cyan);color:#031015;box-shadow:0 0 17px rgba(0,229,255,.28)}
+.buttons a:hover:after{color:#031015}
+.buttons .key{border-color:rgba(0,229,255,.35);background:rgba(255,255,255,.025);color:#a8c1ca}
+.buttons .key:after{color:var(--cyan)}
+.site-footer{width:min(1180px,calc(100% - 44px));margin:52px auto 0;padding:25px 0 28px;border-top:1px solid rgba(0,229,255,.14);text-align:center}
+.footer-brand{font:800 22px Orbitron,sans-serif;letter-spacing:2px}
+.site-footer p{margin:9px 0 15px;color:#718994;font-size:9px;letter-spacing:1.4px}
+.footer-links{display:flex;justify-content:center;flex-wrap:wrap;gap:18px;margin:0 0 18px}
+.footer-links a{color:#8ca5af;font-size:11px}
+.footer-links a:hover{color:var(--cyan)}
+.site-footer small{color:#50636b;font-size:9px;letter-spacing:1px}
+.popup{position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;padding:18px;background:rgba(1,5,8,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.popup.hidden{display:none}
+.popup-card{width:min(430px,100%);padding:30px 27px 24px;border:1px solid rgba(0,229,255,.48);border-radius:20px;background:linear-gradient(150deg,#0d1d26,#070d13 70%);box-shadow:0 0 55px rgba(0,229,255,.16);text-align:center}
+.popup-mark{width:55px;height:55px;margin:0 auto 17px;display:grid;place-items:center;border:1px solid var(--cyan);border-radius:14px;color:var(--cyan);font:800 27px Orbitron;box-shadow:0 0 22px rgba(0,229,255,.2)}
+.popup-card h2{margin:10px 0;font:800 19px Orbitron,sans-serif;letter-spacing:1px}
+.popup-copy{margin:0 0 20px;color:#9ab0b9;font-size:12px;line-height:1.7}
+.popup-links{display:grid;gap:9px;margin-bottom:17px}
+.popup-links a{display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border:1px solid rgba(0,229,255,.2);border-radius:9px;background:rgba(0,229,255,.045);font-size:12px;font-weight:700}
+.popup-links a span{color:var(--cyan);font-size:17px}
+.confirm-button{width:100%;min-height:46px;border:0;border-radius:9px;background:var(--cyan);color:#031015;font-size:11px;font-weight:900;letter-spacing:1px;cursor:pointer;box-shadow:0 0 22px rgba(0,229,255,.2)}
+.confirm-button:hover{filter:brightness(1.1)}
+.popup-foot{margin:17px 0 0;color:#58717b;font:700 9px Orbitron;letter-spacing:2px}
+@media(max-width:760px){
+ .site-header,main,.site-footer{width:calc(100% - 28px)}
+ .site-header{height:65px}
+ .brand{font-size:19px}
+ .hero{min-height:220px;margin:18px 0 16px;padding:32px 24px}
+ .hero-emblem{right:-27px;width:135px;height:135px;font-size:66px;opacity:.45}
+ .hero-content{max-width:75%}
+ .hero h1{font-size:clamp(39px,11vw,58px)}
+ .hero h2{font-size:12px;letter-spacing:1px}
+ .hero p{font-size:11px;line-height:1.6}
+ .game-tabs{gap:8px;margin-bottom:27px}
+ .game-tab{min-height:58px;padding:0 12px;gap:9px}
+ .tab-name{font-size:10px;letter-spacing:.5px}
+ .section-heading h2{font-size:24px}
+ .game-list{grid-template-columns:1fr;gap:11px}
+ .game-card{grid-template-columns:104px minmax(0,1fr);gap:12px;padding:11px}
+ .image-box{width:104px}
+ .game-card h3{font-size:13px}
+ .game-description{font-size:10px;margin:6px 0 9px}
+ .buttons{gap:7px}
+ .buttons a{min-height:37px;font-size:10px}
+ .site-footer{margin-top:38px}
+}
+@media(max-width:390px){
+ .header-caption{font-size:8px;letter-spacing:1px}
+ .game-card{grid-template-columns:88px minmax(0,1fr);gap:10px;padding:9px}
+ .image-box{width:88px}
+ .game-card h3{font-size:12px}
+ .status{font-size:7px;padding:3px 5px}
+ .buttons a{font-size:9px}
+}
+@media(min-width:1100px){
+ .game-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .game-card{grid-template-columns:145px minmax(0,1fr);padding:16px}
+ .image-box{width:145px}
+ .game-card h3{font-size:16px}
+}
+
+@media(max-width:700px){
+  .hero-banner{min-height:230px;padding:30px 24px;border-radius:17px}
+  .banner-art{position:absolute;right:-38px;top:25px;width:170px;height:170px;margin:0;opacity:.58}
+  .banner-core{width:82px;height:82px;font-size:42px;border-radius:22px}
+  .banner-orbit{width:145px;height:145px}
+  .orbit-two{width:165px;height:165px}
+  .banner-chip{font-size:7px;padding:6px 7px}
+  .chip-top{right:0}.chip-bottom{left:-3px}
+  .banner-wordmark{font-size:clamp(35px,10vw,52px)}
+  .banner-subtitle{font-size:12px;letter-spacing:1px}
+  .banner-caption{font-size:8px;letter-spacing:1.3px}
+}
+@media(prefers-reduced-motion:reduce){
+  .brand-symbol:before,.brand-symbol:after,.orbit-one,.orbit-two{animation:none}
+}

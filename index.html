@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#05090d">
+  <meta name="description" content="MONTER - PUBG Mobile và Liên Quân">
+  <title>MONTER</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="popup" id="telegramPopup" role="dialog" aria-modal="true" aria-labelledby="popupTitle">
+    <div class="popup-card">
+      <div class="popup-mark">M</div>
+      <span class="eyebrow">MONTER COMMUNITY</span>
+      <h2 id="popupTitle">KẾT NỐI VỚI MONTER</h2>
+      <p class="popup-copy">Tham gia các kênh Telegram để nhận thông báo cập nhật mới nhất.</p>
+      <div class="popup-links">
+        <a href="https://t.me/monterhax" target="_blank" rel="noopener noreferrer">Telegram chính <span>↗</span></a>
+        <a href="https://t.me/montercheat" target="_blank" rel="noopener noreferrer">Telegram phụ <span>↗</span></a>
+        <a href="https://t.me/MTPUBGiOS" target="_blank" rel="noopener noreferrer">Telegram phụ 2 <span>↗</span></a>
+      </div>
+      <button class="confirm-button" id="confirmEnter" type="button">XÁC NHẬN VÀO WEBSITE</button>
+      <p class="popup-foot">WELCOME TO MONTER</p>
+    </div>
+  </div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="MONTER trang chủ"><span class="brand-symbol">M</span><span>MONTER</span></a>
+    <span class="header-caption">GAMING HUB <i></i></span>
+  </header>
+
+  <main>
+    <section class="hero-banner" aria-label="MONTER Gaming banner">
+      <div class="banner-grid" aria-hidden="true"></div>
+      <div class="banner-glow" aria-hidden="true"></div>
+      <div class="banner-copy">
+        <span class="banner-kicker"><i></i> OFFICIAL GAMING HUB</span>
+        <div class="banner-wordmark">MONTER<span>.</span></div>
+        <div class="banner-subtitle">PUBG MOBILE <b>×</b> LIÊN QUÂN</div>
+        <div class="banner-caption">DOWNLOAD CENTER <span>/</span> GAME LIBRARY</div>
+      </div>
+      <div class="banner-art" aria-hidden="true">
+        <div class="banner-orbit orbit-one"></div>
+        <div class="banner-orbit orbit-two"></div>
+        <div class="banner-core">M</div>
+        <span class="banner-chip chip-top">MONTER SYSTEM</span>
+        <span class="banner-chip chip-bottom">CYBER GAMING</span>
+      </div>
+      <div class="banner-edge" aria-hidden="true"></div>
+    </section>
+
+    <nav class="game-tabs" aria-label="Chọn game">
+      <button class="game-tab active" type="button" data-category="pubg" aria-selected="true">
+        <span class="tab-index">01</span><span class="tab-name">PUBG MOBILE</span><span class="tab-arrow">↗</span>
+      </button>
+      <button class="game-tab" type="button" data-category="lqm" aria-selected="false">
+        <span class="tab-index">02</span><span class="tab-name">LIÊN QUÂN</span><span class="tab-arrow">↗</span>
+      </button>
+    </nav>
+
+    <section class="game-section active" data-game-section="pubg" id="pubg">
+      <div class="section-heading"><div><span class="eyebrow">GAME LIBRARY / 01</span><h2>PUBG <span>MOBILE</span></h2></div><span class="section-count">PUBG</span></div>
+      <div class="game-list" data-game-list="pubg"></div>
+    </section>
+
+    <section class="game-section" data-game-section="lqm" id="lqm">
+      <div class="section-heading"><div><span class="eyebrow">GAME LIBRARY / 02</span><h2>LIÊN <span>QUÂN</span></h2></div><span class="section-count">AOV</span></div>
+      <div class="game-list" data-game-list="lqm"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="#top">MONTER<span>.</span></a>
+    <p>PUBG MOBILE &nbsp; / &nbsp; LIÊN QUÂN MOBILE</p>
+    <div class="footer-links">
+      <a href="https://t.me/monterhax" target="_blank" rel="noopener noreferrer">Telegram</a>
+      <a href="https://t.me/montercheat" target="_blank" rel="noopener noreferrer">Telegram phụ</a>
+      <a href="https://t.me/MTPUBGiOS" target="_blank" rel="noopener noreferrer">Telegram phụ 2</a>
+    </div>
+    <small>© 2026 MONTER. ALL RIGHTS RESERVED.</small>
+  </footer>
+
+  <script src="games.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
