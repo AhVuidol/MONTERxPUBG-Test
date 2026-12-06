@@ -187,7 +187,7 @@ window.MONTER_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "https://ipas.cc/9n6p1h",
+        "url": "https://ipas.cc/o3s3tz",
         "className": "install"
       },
       {
