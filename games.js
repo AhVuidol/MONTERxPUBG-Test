@@ -219,6 +219,29 @@ window.MONTER_GAMES = [
     ]
   },
   {
+     "type": "game",
+    "category": "lqm",
+    "group": "",
+    "name": "Hack Liên Quân 3105",
+    "description": "Lưu Ý : Hỗ Trợ iOS 17.0 - 26.6.1\n    Bản Này Chơi Trên Game Gốc Nhé",
+    "image": "assets/images/lqm-3105.JPG",
+    "cover": "assets/images/lqm-3105.JPG",
+    "icon": "",
+    "status": "ĐANG HOẠT ĐỘNG",
+    "buttons": [
+      {
+        "label": "Link Trực Tiếp",
+        "url": "https://ipa.yong38.com/bcewexde",
+        "className": "install"
+      },
+      {
+        "label": "Lấy Key",
+        "url": "https://link4sub.com/dyvtzqw3",
+        "className": "key"
+      }
+    ]
+  },
+  {
     "type": "heading",
     "category": "lqm",
     "title": "HACK LIÊN QUÂN Android"
