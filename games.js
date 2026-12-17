@@ -275,14 +275,14 @@ window.MONTER_GAMES = [
     "category": "ff",
     "group": "",
     "name": "TiPA Hack Free Fire",
-    "description": "Lưu Ý : Yêu Cầu Thiết Bị Đã Jb RoôtHide\n    Khi Vào Ứng Dụng Chọn Mục KERNEL ( Ko Chọn Mục Khác )\n    Chỉ Sử Dụng Esp + Bullet , AimBot = Band",
+    "description": "Lưu Ý : Yêu Cầu Thiết Bị Đã Jb RootHide\n    Khi Vào Ứng Dụng Chọn Mục KERNEL ( Ko Chọn Mục Khác )\n    Chỉ Sử Dụng Esp + Bullet , AimBot = Band",
     "image": "assets/images/freefire-tipa.jpg",
     "cover": "assets/images/freefire-tipa.jpg",
     "icon": "",
     "status": "FREE FIRE",
     "buttons": [
       {
-        "label": "Link Tải IPA",
+        "label": "Link Tải TiPA",
         "url": "https://drive.google.com/file/d/12ot7NI9oHfqBM5qKZICXMZuqAu38uB12/view?usp=drivesdk",
         "className": "install"
       },
