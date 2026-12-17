@@ -19,12 +19,12 @@ window.MONTER_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "https://appinstall.cloud/install/fmdanift9999",
+        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Ffmdanift9999.plist%3Fv%3Dd4dd2636961fd10c",
         "className": "install"
       },
       {
         "label": "Lấy Key",
-        "url": "https://link4sub.com/cuae843c",
+        "url": "https://link4sub.com/gknmx29s",
         "className": "key"
       }
     ]
@@ -47,7 +47,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://link4sub.com/gdektf23",
+        "url": "https://link4sub.com/buv8zzs4",
         "className": "key"
       }
     ]
@@ -57,7 +57,7 @@ window.MONTER_GAMES = [
     "category": "pubg",
     "group": "",
     "name": "Hack Pubg Zoro 4.7",
-    "description": "Lưu Ý : Bắn An Toàn\n    Hạn Chế AimBot",
+    "description": "Lưu Ý : Bắn An Toàn\n    Hạn Chế AimBot\n    GET KEY CHỌN CÁI NÀO CÓ [ PUBG ZORO ĐỘC QUYỀN ]",
     "image": "assets/images/pubg-zorov.PNG",
     "cover": "assets/images/pubg-zorov.PNG",
     "icon": "",
@@ -70,7 +70,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://link4sub.com/x88ng33n",
+        "url": "https://link4sub.com/gzudeu7w",
         "className": "key"
       }
     ]
@@ -93,7 +93,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://link4sub.com/jauuq98e",
+        "url": "https://link4sub.com/gzudeu7w",
         "className": "key"
       }
     ]
@@ -116,7 +116,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://link4sub.com/jauuq98e",
+        "url": "https://link4sub.com/gzudeu7w",
         "className": "key"
       }
     ]
@@ -144,7 +144,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://link4sub.com/c2nh366s",
+        "url": "https://link4sub.com/ykds9nkr",
         "className": "key"
            }
     ]
@@ -167,7 +167,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://link4sub.com/ymre6ppr",
+        "url": "https://link4sub.com/h29xnpad",
         "className": "key"
       }
     ]
@@ -190,7 +190,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://link4sub.com/475ee45a",
+        "url": "https://link4sub.com/53rvsgda",
         "className": "key"
       }
     ]
@@ -213,7 +213,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://link4sub.com/dxjmby7m",
+        "url": "https://link4sub.com/u8d8d8b6",
         "className": "key"
       }
     ]
@@ -236,7 +236,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://link4sub.com/dyvtzqw3",
+        "url": "https://link4sub.com/ajsazmwp",
         "className": "key"
       }
     ]
@@ -264,7 +264,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://link4sub.com/4q8jtedr",
+        "url": "https://link4sub.com/733fvk66",
         "className": "key"
       }
     ]
