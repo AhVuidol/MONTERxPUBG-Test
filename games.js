@@ -24,7 +24,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://link4sub.com/gknmx29s",
+        "url": "https://link4sub.com/3nkh6ddb",
         "className": "key"
       }
     ]
@@ -47,7 +47,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://link4sub.com/buv8zzs4",
+        "url": "https://link4sub.com/388k8umc",
         "className": "key"
       }
     ]
@@ -70,7 +70,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://link4sub.com/gzudeu7w",
+        "url": "https://link4sub.com/2pa8967f",
         "className": "key"
       }
     ]
@@ -93,7 +93,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://link4sub.com/gzudeu7w",
+        "url": "https://link4sub.com/2pa8967f",
         "className": "key"
       }
     ]
@@ -116,7 +116,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://link4sub.com/gzudeu7w",
+        "url": "https://link4sub.com/2pa8967f",
         "className": "key"
       }
     ]
@@ -144,7 +144,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://link4sub.com/ykds9nkr",
+        "url": "https://link4sub.com/ju2mfah4",
         "className": "key"
            }
     ]
@@ -167,7 +167,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://link4sub.com/h29xnpad",
+        "url": "https://link4sub.com/muztt8xq",
         "className": "key"
       }
     ]
@@ -190,7 +190,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://link4sub.com/53rvsgda",
+        "url": "https://link4sub.com/6vtzedcb",
         "className": "key"
       }
     ]
@@ -213,7 +213,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://link4sub.com/u8d8d8b6",
+        "url": "https://link4sub.com/7vdyyyt4",
         "className": "key"
       }
     ]
@@ -236,7 +236,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://link4sub.com/ajsazmwp",
+        "url": "https://link4sub.com/7kkg8asf",
         "className": "key"
       }
     ]
@@ -264,7 +264,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://link4sub.com/733fvk66",
+        "url": "https://link4sub.com/baw7rcyw",
         "className": "key"
       }
     ]
@@ -288,7 +288,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://link4sub.com/9uk739vc",
+        "url": "https://link4sub.com/b7fvmcz6",
         "className": "key"
       }
     ]
@@ -311,7 +311,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://link4sub.com/9uk739vc",
+        "url": "https://link4sub.com/b7fvmcz6",
         "className": "key"
       }
     ]
