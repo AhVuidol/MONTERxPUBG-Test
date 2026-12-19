@@ -11,7 +11,7 @@ window.MONTER_GAMES = [
     "category": "pubg",
     "group": "",
     "name": "Hack Dracula Pro 4.7",
-    "description": "Lưu Ý : Bật Nhà Phát Triển iOS Để Mod Skin\n    Bấm Góc Trái Trên Cùng Màn Để Mở Menu",
+    "description": "Lưu Ý : GET KEY CHỌN CÁI NÀO CÓ [ PUBG DRACULA ]\n    Bật Nhà Phát Triển iOS Để Mod Skin\n    Bấm Góc Trái Trên Cùng Màn Để Mở Menu",
     "image": "assets/images/pubg-dracula.PNG",
     "cover": "assets/images/pubg-dracula.PNG",
     "icon": "",
