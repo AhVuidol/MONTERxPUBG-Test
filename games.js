@@ -231,7 +231,7 @@ window.MONTER_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "https://ipa.yong38.com/bcewexde",
+        "url": "https://ipa.yong38.com/xs6uo44o",
         "className": "install"
       },
       {
