@@ -42,7 +42,7 @@ window.MONTER_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "https://appinstall.cloud/install/hecoiwc02222",
+        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fhecoiwc02222.plist%3Fv%3Df93ed3e6c498d2de",
         "className": "install"
       },
       {
@@ -65,7 +65,7 @@ window.MONTER_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Forcghgcr5555.plist%3Fv%3D04416203877aa80f",
+        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Forcghgcr5555.plist%3Fv%3D79fb80cb1733fb99",
         "className": "install"
       },
       {
@@ -88,7 +88,7 @@ window.MONTER_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "https://appinstall.cloud/install/jp2tnws33333",
+        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fjp2tnws33333.plist%3Fv%3D2a4f6a60cd9d8a69",
         "className": "install"
       },
       {
@@ -111,7 +111,7 @@ window.MONTER_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "https://appinstall.cloud/install/phxmmeku5555",
+        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fhsd58s5r1111.plist%3Fv%3D7a3c6cde2785d2a3",
         "className": "install"
       },
       {
@@ -344,7 +344,7 @@ window.MONTER_GAMES = [
     "icon": "",
     "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
-      {"label": "Link Trực Tiếp", "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fiu0ehzi00000.plist%3Fv%3Dd64f29aebfb0600c", "className": "install"},
+      {"label": "Link Trực Tiếp", "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fiu0ehzi00000.plist%3Fv%3D844dcd8f1c711665", "className": "install"},
       {"label": "Lấy Key", "url": "https://link4sub.com/2pa8967f", "className": "key"}
     ]
   },
