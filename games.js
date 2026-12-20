@@ -279,7 +279,7 @@ window.MONTER_GAMES = [
     "image": "assets/images/freefire-tipa.jpg",
     "cover": "assets/images/freefire-tipa.jpg",
     "icon": "",
-    "status": "FREE FIRE",
+    "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
       {
         "label": "Link Tải TiPA",
@@ -302,7 +302,7 @@ window.MONTER_GAMES = [
     "image": "assets/images/freefire-ds.jpg",
     "cover": "assets/images/freefire-ds.jpg",
     "icon": "",
-    "status": "FREE FIRE",
+    "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
       {
         "label": "Link Tải IPA",
@@ -327,7 +327,7 @@ window.MONTER_GAMES = [
     "image": "assets/images/fc-mobile-ios.jpeg",
     "cover": "assets/images/fc-mobile-ios.jpeg",
     "icon": "",
-    "status": "iOS",
+    "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
       {"label": "Link Trực Tiếp", "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Ffyhqllhp6666.plist%3Fv%3D0ac50eb12eff1dec", "className": "install"},
       {"label": "Lấy Key", "url": "https://link4sub.com/2pa8967f", "className": "key"}
@@ -342,7 +342,7 @@ window.MONTER_GAMES = [
     "image": "assets/images/play-together-ios.webp",
     "cover": "assets/images/play-together-ios.webp",
     "icon": "",
-    "status": "iOS",
+    "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
       {"label": "Link Trực Tiếp", "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fiu0ehzi00000.plist%3Fv%3Dd64f29aebfb0600c", "className": "install"},
       {"label": "Lấy Key", "url": "https://link4sub.com/2pa8967f", "className": "key"}
@@ -357,7 +357,7 @@ window.MONTER_GAMES = [
     "image": "assets/images/delta-force-ios.webp",
     "cover": "assets/images/delta-force-ios.webp",
     "icon": "",
-    "status": "iOS",
+    "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
       {"label": "Link iPA", "url": "https://appinstall.cloud/package-cache/t7mhi0ja2222/bzyms6i-f4391-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1", "className": "install"},
       {"label": "Lấy Key", "url": "https://link4sub.com/2pa8967f", "className": "key"}
@@ -372,7 +372,7 @@ window.MONTER_GAMES = [
     "image": "assets/images/valorant-ios.webp",
     "cover": "assets/images/valorant-ios.webp",
     "icon": "",
-    "status": "iOS",
+    "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
       {"label": "Link iPA", "url": "https://appinstall.cloud/package-cache/6myarhw11111/ehmbic3-f4392-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1", "className": "install"},
       {"label": "Lấy Key", "url": "https://link4sub.com/2pa8967f", "className": "key"}
