@@ -323,14 +323,14 @@ window.MONTER_GAMES = [
     "category": "other",
     "group": "",
     "name": "Hack FC Mobile iOS",
-    "description": "Link Trực Tiếp & Lấy Key",
+    "description": "Lưu Ý : GET KEY CHỌN CÁI NÀO CÓ [ FC ĐÁ BANH ]",
     "image": "assets/images/fc-mobile-ios.jpeg",
     "cover": "assets/images/fc-mobile-ios.jpeg",
     "icon": "",
     "status": "iOS",
     "buttons": [
-      {"label": "Link Trực Tiếp", "url": "", "className": "install"},
-      {"label": "Lấy Key", "url": "", "className": "key"}
+      {"label": "Link Trực Tiếp", "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Ffyhqllhp6666.plist%3Fv%3D0ac50eb12eff1dec", "className": "install"},
+      {"label": "Lấy Key", "url": "https://link4sub.com/2pa8967f", "className": "key"}
     ]
   },
   {
@@ -338,14 +338,14 @@ window.MONTER_GAMES = [
     "category": "other",
     "group": "",
     "name": "Hack Play Together iOS",
-    "description": "Link Trực Tiếp & Lấy Key",
+    "description": "Lưu Ý : GET KEY CHỌN CÁI NÀO CÓ [ PLAY TOGETHER CÂU CÁ ]\n    GEYKEY Xong Vào Cài Đặt Tin Cậy Nó Báo Lỗi Thì Anh Em Kệ\n    Cứ Sao Chép Key Nhập Vào Là Được",
     "image": "assets/images/play-together-ios.webp",
     "cover": "assets/images/play-together-ios.webp",
     "icon": "",
     "status": "iOS",
     "buttons": [
-      {"label": "Link Trực Tiếp", "url": "", "className": "install"},
-      {"label": "Lấy Key", "url": "", "className": "key"}
+      {"label": "Link Trực Tiếp", "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fiu0ehzi00000.plist%3Fv%3Dd64f29aebfb0600c", "className": "install"},
+      {"label": "Lấy Key", "url": "https://link4sub.com/2pa8967f", "className": "key"}
     ]
   },
   {
@@ -353,14 +353,14 @@ window.MONTER_GAMES = [
     "category": "other",
     "group": "",
     "name": "Hack Delta Force iOS",
-    "description": "Link iPA & Lấy Key",
+    "description": "Lưu Ý : GET KEY CHỌN CÁI NÀO CÓ [ DELTA VIP XUMOD ]\n    Chơi Mod Skin Thì Bật Lên Xong Tắt Liền Nếu Không Là Band Nhé\n    Chơi Esp = Bất Tử",
     "image": "assets/images/delta-force-ios.webp",
     "cover": "assets/images/delta-force-ios.webp",
     "icon": "",
     "status": "iOS",
     "buttons": [
-      {"label": "Link iPA", "url": "", "className": "install"},
-      {"label": "Lấy Key", "url": "", "className": "key"}
+      {"label": "Link iPA", "url": "https://appinstall.cloud/package-cache/t7mhi0ja2222/bzyms6i-f4391-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1", "className": "install"},
+      {"label": "Lấy Key", "url": "https://link4sub.com/2pa8967f", "className": "key"}
     ]
   },
   {
@@ -368,14 +368,14 @@ window.MONTER_GAMES = [
     "category": "other",
     "group": "",
     "name": "Hack Valorant iOS",
-    "description": "Link iPA & Lấy Key",
+    "description": "Lưu Ý : GET KEY CHỌN CÁI NÀO CÓ [ Valorant Mobile ]",
     "image": "assets/images/valorant-ios.webp",
     "cover": "assets/images/valorant-ios.webp",
     "icon": "",
     "status": "iOS",
     "buttons": [
-      {"label": "Link iPA", "url": "", "className": "install"},
-      {"label": "Lấy Key", "url": "", "className": "key"}
+      {"label": "Link iPA", "url": "https://appinstall.cloud/package-cache/6myarhw11111/ehmbic3-f4392-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1", "className": "install"},
+      {"label": "Lấy Key", "url": "https://link4sub.com/2pa8967f", "className": "key"}
     ]
   }
 
