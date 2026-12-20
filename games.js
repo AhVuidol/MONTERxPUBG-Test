@@ -223,7 +223,7 @@ window.MONTER_GAMES = [
     "category": "lqm",
     "group": "",
     "name": "Hack Liên Quân 3105",
-    "description": "Lưu Ý : Hỗ Trợ iOS 17.0 - 26.6.1\n    Bản Này Chơi Trên Game Gốc Nhé",
+    "description": "Lưu Ý : Phang Chill Chill",
     "image": "assets/images/lqm-3105.JPG",
     "cover": "assets/images/lqm-3105.JPG",
     "icon": "",
