@@ -271,6 +271,29 @@ window.MONTER_GAMES = [
   }
   ,
   {
+     "type": "game",
+    "category": "ff",
+    "group": "",
+    "name": "iPA VN Hack Free Fire",
+    "description": "Lưu Ý : GET KEY CHỌN CÁI NÀO CÓ [ FREE FIRE VN iPA ]\n    Chơi Trên Game Gốc",
+    "image": "assets/images/zoroff-ios.JPG",
+    "cover": "assets/images/zoroff-ios.JPG",
+    "icon": "",
+    "status": "ĐANG HOẠT ĐỘNG",
+    "buttons": [
+      {
+        "label": "Link Tải iPA",
+        "url": "https://appinstall.cloud/package-cache/iixa99l33333/dscelam-f4363-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
+        "className": "install"
+      },
+      {
+        "label": "Lấy Key",
+        "url": "https://link4sub.com/2pa8967f",
+        "className": "key"
+      }
+    ]
+  },
+  {
     "type": "game",
     "category": "ff",
     "group": "",
