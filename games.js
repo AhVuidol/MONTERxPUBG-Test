@@ -122,6 +122,29 @@ window.MONTER_GAMES = [
     ]
   },
   {
+     "type": "game",
+    "category": "pubg",
+    "group": "",
+    "name": "Hack Pubg KingMod 4.7",
+    "description": "Lưu Ý : GET KEY CHỌN CÁI NÀO CÓ [ KINGMOD ]\n    Sao Chép Key Trước Khi Mở Game",
+    "image": "assets/images/pubg-kingmod.JPG",
+    "cover": "assets/images/pubg-kingmof.JPG",
+    "icon": "",
+    "status": "ĐANG HOẠT ĐỘNG",
+    "buttons": [
+      {
+        "label": "Link iPA",
+        "url": "https://appinstall.cloud/package-cache/vk5yuwyh0000/k07z2it-f4402-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
+        "className": "install"
+      },
+      {
+        "label": "Lấy Key",
+        "url": "https://link4sub.com/2pa8967f",
+        "className": "key"
+      }
+    ]
+  },
+  {
     "type": "heading",
     "category": "pubg",
     "title": "HACK PUBG MOBILE Android"
