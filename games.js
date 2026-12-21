@@ -24,7 +24,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://layma.net/qyl3O1Vd5",
+        "url": "https://link4sub.com/tdycwra9",
         "className": "key"
       }
     ]
@@ -70,7 +70,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://layma.net/5DDoEn3sG",
+        "url": "https://link4sub.com/tdycwra9",
         "className": "key"
       }
     ]
@@ -93,7 +93,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://layma.net/LHBDrEUts",
+        "url": "https://link4sub.com/tdycwra9",
         "className": "key"
       }
     ]
@@ -116,7 +116,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://layma.net/n844i9bzy",
+        "url": "https://link4sub.com/tdycwra9",
         "className": "key"
       }
     ]
@@ -139,7 +139,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://layma.net/eqp8T2NtP",
+        "url": "https://link4sub.com/tdycwra9",
         "className": "key"
       }
     ]
@@ -311,7 +311,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://layma.net/NikRTLzmm",
+        "url": "https://link4sub.com/tdycwra9",
         "className": "key"
       }
     ]
@@ -376,7 +376,7 @@ window.MONTER_GAMES = [
     "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
       {"label": "Link Trực Tiếp", "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Ffyhqllhp6666.plist%3Fv%3D0ac50eb12eff1dec", "className": "install"},
-      {"label": "Lấy Key", "url": "https://layma.net/oenRuDD47", "className": "key"}
+      {"label": "Lấy Key", "url": "https://link4sub.com/tdycwra9", "className": "key"}
     ]
   },
   {
@@ -391,7 +391,7 @@ window.MONTER_GAMES = [
     "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
       {"label": "Link Trực Tiếp", "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fiu0ehzi00000.plist%3Fv%3D844dcd8f1c711665", "className": "install"},
-      {"label": "Lấy Key", "url": "https://layma.net/mCYsmneBz", "className": "key"}
+      {"label": "Lấy Key", "url": "https://link4sub.com/tdycwra9", "className": "key"}
     ]
   },
   {
@@ -406,7 +406,7 @@ window.MONTER_GAMES = [
     "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
       {"label": "Link iPA", "url": "https://appinstall.cloud/package-cache/t7mhi0ja2222/bzyms6i-f4391-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1", "className": "install"},
-      {"label": "Lấy Key", "url": "https://layma.net/JX9hcAiYq", "className": "key"}
+      {"label": "Lấy Key", "url": "https://link4sub.com/tdycwra9", "className": "key"}
     ]
   },
   {
@@ -421,7 +421,7 @@ window.MONTER_GAMES = [
     "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
       {"label": "Link iPA", "url": "https://appinstall.cloud/package-cache/6myarhw11111/ehmbic3-f4392-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1", "className": "install"},
-      {"label": "Lấy Key", "url": "https://layma.net/rEln3ldLl", "className": "key"}
+      {"label": "Lấy Key", "url": "https://link4sub.com/tdycwra9", "className": "key"}
     ]
   }
 
