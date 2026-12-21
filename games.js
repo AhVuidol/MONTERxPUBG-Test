@@ -133,8 +133,8 @@ window.MONTER_GAMES = [
     "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
       {
-        "label": "Link iPA",
-        "url": "https://appinstall.cloud/package-cache/vk5yuwyh0000/k07z2it-f4402-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
+        "label": "Link Trực Tiếp",
+        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2F17xw5r3p5555.plist%3Fv%3D31f6a00d53166ee9",
         "className": "install"
       },
       {
