@@ -47,7 +47,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://layma.net/SfnGeZrFn",
+        "url": "https://link4sub.com/mm5wxrzy",
         "className": "key"
       }
     ]
@@ -167,7 +167,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://layma.net/0CZ7zI2v3",
+        "url": "https://link4sub.com/fxmg8wzw",
         "className": "key"
            }
     ]
@@ -190,7 +190,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://layma.net/3WpUzI3x4",
+        "url": "https://link4sub.com/qzspt3wc",
         "className": "key"
       }
     ]
@@ -213,7 +213,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://layma.net/SaSUdKTz5",
+        "url": "https://link4sub.com/d78m4x5v",
         "className": "key"
       }
     ]
@@ -236,7 +236,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://layma.net/fksigE5So",
+        "url": "https://link4sub.com/ctgqt4td",
         "className": "key"
       }
     ]
@@ -259,7 +259,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://layma.net/rqXGQ6dPP",
+        "url": "https://link4sub.com/t78w2nqj",
         "className": "key"
       }
     ]
@@ -287,7 +287,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://layma.net/Kc0vKPFeO",
+        "url": "https://link4sub.com/ft4fvwvv",
         "className": "key"
       }
     ]
@@ -334,7 +334,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://layma.net/z6TcrteYB",
+        "url": "https://link4sub.com/ccb7qsur",
         "className": "key"
       }
     ]
@@ -357,7 +357,7 @@ window.MONTER_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://layma.net/z6TcrteYB",
+        "url": "https://link4sub.com/ccb7qsur",
         "className": "key"
       }
     ]
