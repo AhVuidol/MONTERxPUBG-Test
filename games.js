@@ -19,7 +19,7 @@ window.MONTER_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Ffmdanift9999.plist%3Fv%3Dd4dd2636961fd10c",
+        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Ffmdanift9999.plist%3Fv%3D84b70904a13d8546",
         "className": "install"
       },
       {
@@ -42,7 +42,7 @@ window.MONTER_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fhecoiwc02222.plist%3Fv%3Df93ed3e6c498d2de",
+        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fhecoiwc02222.plist%3Fv%3D8eb130fb5617f94a",
         "className": "install"
       },
       {
@@ -65,7 +65,7 @@ window.MONTER_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Forcghgcr5555.plist%3Fv%3D79fb80cb1733fb99",
+        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Forcghgcr5555.plist%3Fv%3Ddf1e8d4403366294",
         "className": "install"
       },
       {
@@ -88,7 +88,7 @@ window.MONTER_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fjp2tnws33333.plist%3Fv%3D2a4f6a60cd9d8a69",
+        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fjp2tnws33333.plist%3Fv%3Dff9f9ba7bcee0a44",
         "className": "install"
       },
       {
@@ -134,7 +134,7 @@ window.MONTER_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2F17xw5r3p5555.plist%3Fv%3D31f6a00d53166ee9",
+        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2F17xw5r3p5555.plist%3Fv%3D4f08c361c1243389",
         "className": "install"
       },
       {
@@ -375,7 +375,7 @@ window.MONTER_GAMES = [
     "icon": "",
     "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
-      {"label": "Link Trực Tiếp", "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Ffyhqllhp6666.plist%3Fv%3D0ac50eb12eff1dec", "className": "install"},
+      {"label": "Link Trực Tiếp", "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Ffyhqllhp6666.plist%3Fv%3Df7a64ccda2a1c739", "className": "install"},
       {"label": "Lấy Key", "url": "https://link4sub.com/tdycwra9", "className": "key"}
     ]
   },
