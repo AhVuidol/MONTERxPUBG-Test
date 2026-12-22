@@ -351,8 +351,8 @@ window.MONTER_IOS_GAMES = [
     "group": "",
     "name": "Hack Zing Speed iOS",
     "description": "Lưu Ý : GET KEY CHỌN CÁI NÀO CÓ [ ZING SPEED IOS ]",
-    "image": "assets/images/play-zing-ios.PNG",
-    "cover": "assets/images/play-zing-ios.PNG",
+    "image": "assets/images/zing-ios.PNG",
+    "cover": "assets/images/zing-ios.PNG",
     "icon": "",
     "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
