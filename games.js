@@ -372,6 +372,29 @@ window.MONTER_IOS_GAMES = [
     "type": "game",
     "category": "other",
     "group": "",
+    "name": "Hack Đấu Trường Chân Lý iOS",
+    "description": "Lưu Ý : GET KEY CHỌN CÁI NÀO CÓ [ TFT ĐẤU TRƯỜNG CHÂN LÝ ]",
+    "image": "assets/images/tft-ios.PNG",
+    "cover": "assets/images/tft-ios.PNG",
+    "icon": "",
+    "status": "ĐANG HOẠT ĐỘNG",
+    "buttons": [
+      {
+        "label": "Link iPA",
+        "url": "https://appinstall.cloud/package-cache/xupyac2z9999/aqpy5v0-f4304-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
+        "className": "install"
+      },
+      {
+        "label": "Lấy Key",
+        "url": "https://link4sub.com/tdycwra9",
+        "className": "key"
+      }
+    ]
+  },
+  {
+    "type": "game",
+    "category": "other",
+    "group": "",
     "name": "Hack Valorant iOS",
     "description": "Lưu Ý : GET KEY CHỌN CÁI NÀO CÓ [ Valorant Mobile ]\n    Chơi Mod Skin Thì Bật Lên Xong Tắt Liền Nếu Không Là Band Nhé\n    Chơi Esp = Bất Tử",
     "image": "assets/images/valorant-ios.webp",
