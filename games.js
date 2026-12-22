@@ -395,6 +395,29 @@ window.MONTER_IOS_GAMES = [
     "type": "game",
     "category": "other",
     "group": "",
+    "name": "Hack CFL Proxy ViP iOS",
+    "description": "Lưu Ý : GET KEY CHỌN CÁI NÀO CÓ [ CFL PROXY ]",
+    "image": "assets/images/cfl-ios.PNG",
+    "cover": "assets/images/cfl-ios.PNG",
+    "icon": "",
+    "status": "ĐANG HOẠT ĐỘNG",
+    "buttons": [
+      {
+        "label": "Link Trực Tiếp",
+        "url": "http://haxvip.pro/CFL-DNS.mobileconfig",
+        "className": "install"
+      },
+      {
+        "label": "Lấy Key",
+        "url": "https://link4sub.com/tdycwra9",
+        "className": "key"
+      }
+    ]
+  },
+  {
+    "type": "game",
+    "category": "other",
+    "group": "",
     "name": "Hack Valorant iOS",
     "description": "Lưu Ý : GET KEY CHỌN CÁI NÀO CÓ [ Valorant Mobile ]\n    Chơi Mod Skin Thì Bật Lên Xong Tắt Liền Nếu Không Là Band Nhé\n    Chơi Esp = Bất Tử",
     "image": "assets/images/valorant-ios.webp",
