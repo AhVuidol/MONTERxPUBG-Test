@@ -349,6 +349,29 @@ window.MONTER_IOS_GAMES = [
     "type": "game",
     "category": "other",
     "group": "",
+    "name": "Hack Zing Speed iOS",
+    "description": "Lưu Ý : GET KEY CHỌN CÁI NÀO CÓ [ ZING SPEED IOS ]",
+    "image": "assets/images/play-zing-ios.PNG",
+    "cover": "assets/images/play-zing-ios.PNG",
+    "icon": "",
+    "status": "ĐANG HOẠT ĐỘNG",
+    "buttons": [
+      {
+        "label": "Link iPA",
+        "url": "https://appinstall.cloud/package-cache/an9warfu7777/wcth7dw-f4361-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
+        "className": "install"
+      },
+      {
+        "label": "Lấy Key",
+        "url": "https://link4sub.com/tdycwra9",
+        "className": "key"
+      }
+    ]
+  },
+  {
+    "type": "game",
+    "category": "other",
+    "group": "",
     "name": "Hack Delta Force iOS",
     "description": "Lưu Ý : GET KEY CHỌN CÁI NÀO CÓ [ DELTA VIP XUMOD ]\n    GEYKEY Xong Vào Cài Đặt Tin Cậy Nó Báo Lỗi Thì Anh Em Kệ\n    Cứ Sao Chép Key Nhập Vào Là Được",
     "image": "assets/images/delta-force-ios.webp",
