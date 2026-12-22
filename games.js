@@ -408,7 +408,7 @@ window.MONTER_ANDROID_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://link4sub.com/tdycwra9",
+        "url": "https://link4sub.com/fxmg8wzw",
         "className": "key"
       }
     ]
