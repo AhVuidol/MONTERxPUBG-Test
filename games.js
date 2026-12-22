@@ -397,8 +397,8 @@ window.MONTER_ANDROID_GAMES = [
     "type": "game",
     "name": "Hack Pubg Mobile 4.7",
     "description": "Lưu Ý : Red Update Online",
-    "image": "",
-    "cover": "",
+    "image": "assets/images/pubg-red.JPG",
+    "cover": "assets/images/pubg-red.JPG",
     "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
       {
