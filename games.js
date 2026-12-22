@@ -1,0 +1,611 @@
+/* MONTER — hai nền tảng. Dữ liệu iOS được giữ nguyên. */
+window.MONTER_IOS_GAMES = [
+  {
+    "type": "game",
+    "category": "pubg",
+    "group": "",
+    "name": "Hack Dracula Pro 4.7",
+    "description": "Lưu Ý : GET KEY CHỌN CÁI NÀO CÓ [ PUBG DRACULA ]\n    Bật Nhà Phát Triển iOS Để Mod Skin\n    Bấm Góc Trái Trên Cùng Màn Để Mở Menu",
+    "image": "assets/images/pubg-dracula.PNG",
+    "cover": "assets/images/pubg-dracula.PNG",
+    "icon": "",
+    "status": "ĐANG HOẠT ĐỘNG",
+    "buttons": [
+      {
+        "label": "Link Trực Tiếp",
+        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Ffmdanift9999.plist%3Fv%3D84b70904a13d8546",
+        "className": "install"
+      },
+      {
+        "label": "Lấy Key",
+        "url": "https://link4sub.com/tdycwra9",
+        "className": "key"
+      }
+    ]
+  },
+  {
+    "type": "game",
+    "category": "pubg",
+    "group": "",
+    "name": "Hack Pubg Luxury 4.7",
+    "description": "Lưu Ý : Máy Yếu Dễ Bị Văng Game\n    Tap 3 Ngón Vào Màn Hình Để Mở Menu",
+    "image": "assets/images/pubg-luxury.PNG",
+    "cover": "assets/images/pubg-luxury.PNG",
+    "icon": "",
+    "status": "ĐANG HOẠT ĐỘNG",
+    "buttons": [
+      {
+        "label": "Link Trực Tiếp",
+        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fhecoiwc02222.plist%3Fv%3D8eb130fb5617f94a",
+        "className": "install"
+      },
+      {
+        "label": "Lấy Key",
+        "url": "https://link4sub.com/mm5wxrzy",
+        "className": "key"
+      }
+    ]
+  },
+  {
+    "type": "game",
+    "category": "pubg",
+    "group": "",
+    "name": "Hack Pubg Zoro 4.7",
+    "description": "Lưu Ý : Bắn An Toàn\n    Hạn Chế AimBot\n    GET KEY CHỌN CÁI NÀO CÓ [ PUBG ZORO ĐỘC QUYỀN ]",
+    "image": "assets/images/pubg-zorov.PNG",
+    "cover": "assets/images/pubg-zorov.PNG",
+    "icon": "",
+    "status": "ĐANG HOẠT ĐỘNG",
+    "buttons": [
+      {
+        "label": "Link Trực Tiếp",
+        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Forcghgcr5555.plist%3Fv%3Ddf1e8d4403366294",
+        "className": "install"
+      },
+      {
+        "label": "Lấy Key",
+        "url": "https://link4sub.com/tdycwra9",
+        "className": "key"
+      }
+    ]
+  },
+  {
+    "type": "game",
+    "category": "pubg",
+    "group": "",
+    "name": "Hack Pubg VNHAX 4.7",
+    "description": "Lưu Ý : GET KEY CHỌN CÁI NÀO CÓ [ PUBG VNHAX ]\n    Bản Này Chơi Ok\n    Máy Anh Em Nào Yếu Cân Nhắc",
+    "image": "assets/images/pubg-vnhax.PNG",
+    "cover": "assets/images/pubg-vnhax.PNG",
+    "icon": "",
+    "status": "ĐANG HOẠT ĐỘNG",
+    "buttons": [
+      {
+        "label": "Link Trực Tiếp",
+        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fjp2tnws33333.plist%3Fv%3Dff9f9ba7bcee0a44",
+        "className": "install"
+      },
+      {
+        "label": "Lấy Key",
+        "url": "https://link4sub.com/tdycwra9",
+        "className": "key"
+      }
+    ]
+  },
+  {
+    "type": "game",
+    "category": "pubg",
+    "group": "",
+    "name": "Hack Pubg Oasis 4.7",
+    "description": "Lưu Ý : GET KEY CHỌN CÁI NÀO CÓ [ PUBG OASIS ]\n    Bắn An Toàn",
+    "image": "assets/images/pubg-oasis.PNG",
+    "cover": "assets/images/pubg-oasis.PNG",
+    "icon": "",
+    "status": "ĐANG HOẠT ĐỘNG",
+    "buttons": [
+      {
+        "label": "Link Trực Tiếp",
+        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fhsd58s5r1111.plist%3Fv%3D7a3c6cde2785d2a3",
+        "className": "install"
+      },
+      {
+        "label": "Lấy Key",
+        "url": "https://link4sub.com/tdycwra9",
+        "className": "key"
+      }
+    ]
+  },
+  {
+    "type": "game",
+    "category": "pubg",
+    "group": "",
+    "name": "Hack Pubg KingMod 4.7",
+    "description": "Lưu Ý : GET KEY CHỌN CÁI NÀO CÓ [ KINGMOD ]\n    Sao Chép Key Trước Khi Mở Game",
+    "image": "assets/images/pubg-kingmod.JPG",
+    "cover": "assets/images/pubg-kingmof.JPG",
+    "icon": "",
+    "status": "ĐANG HOẠT ĐỘNG",
+    "buttons": [
+      {
+        "label": "Link Trực Tiếp",
+        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2F17xw5r3p5555.plist%3Fv%3D4f08c361c1243389",
+        "className": "install"
+      },
+      {
+        "label": "Lấy Key",
+        "url": "https://link4sub.com/tdycwra9",
+        "className": "key"
+      }
+    ]
+  },
+  {
+    "type": "game",
+    "category": "lqm",
+    "group": "",
+    "name": "Hack Liên Quân Map",
+    "description": "Mod Full Skin SSS",
+    "image": "assets/images/lqm-map.JPG",
+    "cover": "assets/images/lqm-map.JPG",
+    "icon": "",
+    "status": "ĐANG HOẠT ĐỘNG",
+    "buttons": [
+      {
+        "label": "Link Trực Tiếp",
+        "url": "https://ipas.cc/9n6p1h",
+        "className": "install"
+      },
+      {
+        "label": "Lấy Key",
+        "url": "https://link4sub.com/qzspt3wc",
+        "className": "key"
+      }
+    ]
+  },
+  {
+    "type": "game",
+    "category": "lqm",
+    "group": "",
+    "name": "Hack Liên Quân Esp",
+    "description": "Lưu Ý : Chấp Tối Đa 12 Phiếu - Ngày\n    Không Được Dồn Quá Nhiều Tố",
+    "image": "assets/images/lqm-esp.JPG",
+    "cover": "assets/images/lqm-esp.JPG",
+    "icon": "",
+    "status": "ĐANG HOẠT ĐỘNG",
+    "buttons": [
+      {
+        "label": "Link Trực Tiếp",
+        "url": "https://ipas.cc/8g9x1q",
+        "className": "install"
+      },
+      {
+        "label": "Lấy Key",
+        "url": "https://link4sub.com/d78m4x5v",
+        "className": "key"
+      }
+    ]
+  },
+  {
+    "type": "game",
+    "category": "lqm",
+    "group": "",
+    "name": "Hack Liên Quân Esp + Map",
+    "description": "Lưu Ý : Chơi Kín\n    Menu Full Chức Năng",
+    "image": "assets/images/lqm-mapesp.JPG",
+    "cover": "assets/images/lqm-mapesp.JPG",
+    "icon": "",
+    "status": "ĐANG HOẠT ĐỘNG",
+    "buttons": [
+      {
+        "label": "Link Trực Tiếp",
+        "url": "https://ipas.cc/o3s3tz",
+        "className": "install"
+      },
+      {
+        "label": "Lấy Key",
+        "url": "https://link4sub.com/ctgqt4td",
+        "className": "key"
+      }
+    ]
+  },
+  {
+    "type": "game",
+    "category": "lqm",
+    "group": "",
+    "name": "Hack Liên Quân 3105",
+    "description": "Lưu Ý : Phang Chill Chill",
+    "image": "assets/images/lqm-3105.JPG",
+    "cover": "assets/images/lqm-3105.JPG",
+    "icon": "",
+    "status": "ĐANG HOẠT ĐỘNG",
+    "buttons": [
+      {
+        "label": "Link Trực Tiếp",
+        "url": "https://ipa.yong38.com/xs6uo44o",
+        "className": "install"
+      },
+      {
+        "label": "Lấy Key",
+        "url": "https://link4sub.com/t78w2nqj",
+        "className": "key"
+      }
+    ]
+  },
+  {
+    "type": "game",
+    "category": "ff",
+    "group": "",
+    "name": "iPA VN Hack Free Fire",
+    "description": "Lưu Ý : GET KEY CHỌN CÁI NÀO CÓ [ FREE FIRE VN iPA ]\n    Chơi Trên Game Gốc",
+    "image": "assets/images/zoroff-ios.JPG",
+    "cover": "assets/images/zoroff-ios.JPG",
+    "icon": "",
+    "status": "ĐANG HOẠT ĐỘNG",
+    "buttons": [
+      {
+        "label": "Link Tải iPA",
+        "url": "https://appinstall.cloud/package-cache/iixa99l33333/dscelam-f4363-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
+        "className": "install"
+      },
+      {
+        "label": "Lấy Key",
+        "url": "https://link4sub.com/tdycwra9",
+        "className": "key"
+      }
+    ]
+  },
+  {
+    "type": "game",
+    "category": "ff",
+    "group": "",
+    "name": "TiPA Hack Free Fire",
+    "description": "Lưu Ý : Yêu Cầu Thiết Bị Đã Jb RootHide\n    Khi Vào Ứng Dụng Chọn Mục KERNEL ( Ko Chọn Mục Khác )\n    Chỉ Sử Dụng Esp + Bullet , AimBot = Band",
+    "image": "assets/images/freefire-tipa.jpg",
+    "cover": "assets/images/freefire-tipa.jpg",
+    "icon": "",
+    "status": "ĐANG HOẠT ĐỘNG",
+    "buttons": [
+      {
+        "label": "Link Tải TiPA",
+        "url": "https://drive.google.com/file/d/1Y8bB2xMA-BT9subckNs9TqK6CpjTy1Zo/view?usp=drivesdk",
+        "className": "install"
+      },
+      {
+        "label": "Lấy Key",
+        "url": "https://link4sub.com/ccb7qsur",
+        "className": "key"
+      }
+    ]
+  },
+  {
+    "type": "game",
+    "category": "ff",
+    "group": "",
+    "name": "DS Hack Free Fire",
+    "description": "Lưu Ý : Hỗ Trợ iOS 17 - 18.7.1 , 26 - 26.0.1\n    Chỉ Sử Dụng Esp + Bullet , AimBot = Band",
+    "image": "assets/images/freefire-ds.jpg",
+    "cover": "assets/images/freefire-ds.jpg",
+    "icon": "",
+    "status": "ĐANG HOẠT ĐỘNG",
+    "buttons": [
+      {
+        "label": "Link Tải IPA",
+        "url": "https://drive.google.com/file/d/1p229QBX-IoOdp1baBrwwK4L0Ag4GpGem/view?usp=drivesdk",
+        "className": "install"
+      },
+      {
+        "label": "Lấy Key",
+        "url": "https://link4sub.com/ccb7qsur",
+        "className": "key"
+      }
+    ]
+  },
+  {
+    "type": "game",
+    "category": "other",
+    "group": "",
+    "name": "Hack FC Mobile iOS",
+    "description": "Lưu Ý : GET KEY CHỌN CÁI NÀO CÓ [ FC ĐÁ BANH ]",
+    "image": "assets/images/fc-mobile-ios.jpeg",
+    "cover": "assets/images/fc-mobile-ios.jpeg",
+    "icon": "",
+    "status": "ĐANG HOẠT ĐỘNG",
+    "buttons": [
+      {
+        "label": "Link Trực Tiếp",
+        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Ffyhqllhp6666.plist%3Fv%3Df7a64ccda2a1c739",
+        "className": "install"
+      },
+      {
+        "label": "Lấy Key",
+        "url": "https://link4sub.com/tdycwra9",
+        "className": "key"
+      }
+    ]
+  },
+  {
+    "type": "game",
+    "category": "other",
+    "group": "",
+    "name": "Hack Play Together iOS",
+    "description": "Lưu Ý : GET KEY CHỌN CÁI NÀO CÓ [ PLAY TOGETHER CÂU CÁ ]",
+    "image": "assets/images/play-together-ios.webp",
+    "cover": "assets/images/play-together-ios.webp",
+    "icon": "",
+    "status": "ĐANG HOẠT ĐỘNG",
+    "buttons": [
+      {
+        "label": "Link Trực Tiếp",
+        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fiu0ehzi00000.plist%3Fv%3D844dcd8f1c711665",
+        "className": "install"
+      },
+      {
+        "label": "Lấy Key",
+        "url": "https://link4sub.com/tdycwra9",
+        "className": "key"
+      }
+    ]
+  },
+  {
+    "type": "game",
+    "category": "other",
+    "group": "",
+    "name": "Hack Delta Force iOS",
+    "description": "Lưu Ý : GET KEY CHỌN CÁI NÀO CÓ [ DELTA VIP XUMOD ]\n    GEYKEY Xong Vào Cài Đặt Tin Cậy Nó Báo Lỗi Thì Anh Em Kệ\n    Cứ Sao Chép Key Nhập Vào Là Được",
+    "image": "assets/images/delta-force-ios.webp",
+    "cover": "assets/images/delta-force-ios.webp",
+    "icon": "",
+    "status": "ĐANG HOẠT ĐỘNG",
+    "buttons": [
+      {
+        "label": "Link iPA",
+        "url": "https://appinstall.cloud/package-cache/t7mhi0ja2222/bzyms6i-f4391-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
+        "className": "install"
+      },
+      {
+        "label": "Lấy Key",
+        "url": "https://link4sub.com/tdycwra9",
+        "className": "key"
+      }
+    ]
+  },
+  {
+    "type": "game",
+    "category": "other",
+    "group": "",
+    "name": "Hack Valorant iOS",
+    "description": "Lưu Ý : GET KEY CHỌN CÁI NÀO CÓ [ Valorant Mobile ]\n    Chơi Mod Skin Thì Bật Lên Xong Tắt Liền Nếu Không Là Band Nhé\n    Chơi Esp = Bất Tử",
+    "image": "assets/images/valorant-ios.webp",
+    "cover": "assets/images/valorant-ios.webp",
+    "icon": "",
+    "status": "ĐANG HOẠT ĐỘNG",
+    "buttons": [
+      {
+        "label": "Link iPA",
+        "url": "https://appinstall.cloud/package-cache/6myarhw11111/ehmbic3-f4392-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
+        "className": "install"
+      },
+      {
+        "label": "Lấy Key",
+        "url": "https://link4sub.com/tdycwra9",
+        "className": "key"
+      }
+    ]
+  }
+];
+window.MONTER_ANDROID_GAMES = [
+  {
+    "type": "game",
+    "name": "Hack Pubg Mobile 4.7",
+    "description": "Lưu Ý : Red Update Online",
+    "image": "",
+    "cover": "",
+    "status": "ĐANG HOẠT ĐỘNG",
+    "buttons": [
+      {
+        "label": "Link APK",
+        "url": "https://t.me/monterhax/1211",
+        "className": "install"
+      },
+      {
+        "label": "Lấy Key",
+        "url": "https://link4sub.com/tdycwra9",
+        "className": "key"
+      }
+    ]
+  },
+  {
+    "type": "game",
+    "name": "Hack Liên Quân",
+    "description": "Lưu Ý : Chấp Tố",
+    "image": "assets/images/lqmb-adr.JPG",
+    "cover": "assets/images/lqmb-adr.JPG",
+    "status": "ĐANG HOẠT ĐỘNG",
+    "buttons": [
+      {
+        "label": "Link APK",
+        "url": "https://www.mediafire.com/file/w6yrbof4jfgu5t9/#LIE%CC%82N+QUA%CC%82N+1.64.1.14+V4.apk/file",
+        "className": "install"
+      },
+      {
+        "label": "Lấy Key",
+        "url": "https://link4sub.com/xwpxstb9",
+        "className": "key"
+      }
+    ]
+  },
+  {
+    "type": "game",
+    "name": "Hack Free Fire BR MOD",
+    "description": "Lưu Ý : Hỗ Trợ NoRoot & Root",
+    "image": "assets/images/ffbr-adr.JPG",
+    "cover": "assets/images/ffbr-adr.JPG",
+    "status": "ĐANG HOẠT ĐỘNG",
+    "buttons": [
+      {
+        "label": "Link APK",
+        "url": "https://www.mediafire.com/file/y4ezuz70d1g5qio/BRModsV1.2_sign.apks/file",
+        "className": "install"
+      },
+      {
+        "label": "Lấy Key",
+        "url": "https://link4sub.com/3uq92tvx",
+        "className": "key"
+      }
+    ]
+  },
+  {
+    "type": "game",
+    "name": "Hack Zing Speed",
+    "description": "Lưu Ý : Full Chức Năng",
+    "image": "assets/images/zingspeed-adr.JPG",
+    "cover": "assets/images/zingspeed-adr.JPG",
+    "status": "ĐANG HOẠT ĐỘNG",
+    "buttons": [
+      {
+        "label": "Link APK",
+        "url": "https://www.mediafire.com/file/6fccnu3z1jasl4b/zing+speed+menu+t%E1%BB%B1+l%C3%A0m.apk/file?action=check",
+        "className": "install"
+      },
+      {
+        "label": "Lấy Key",
+        "url": "https://link4sub.com/3uq92tvx",
+        "className": "key"
+      }
+    ]
+  },
+  {
+    "type": "game",
+    "name": "Hack FC Mobile",
+    "description": "Lưu Ý : Full Chức Năng",
+    "image": "assets/images/fcmb-adr.JPG",
+    "cover": "assets/images/fcmb-adr.JPG",
+    "status": "ĐANG HOẠT ĐỘNG",
+    "buttons": [
+      {
+        "label": "Link APK",
+        "url": "https://www.mediafire.com/file/m9f5ypa203gglzd/FC+Mobile+VN_33.1.07.apk/file",
+        "className": "install"
+      },
+      {
+        "label": "Lấy Key",
+        "url": "https://link4sub.com/3uq92tvx",
+        "className": "key"
+      }
+    ]
+  },
+  {
+    "type": "game",
+    "name": "Hack Đấu Trường Chân Lý",
+    "description": "Lưu Ý : Full Chức Năng",
+    "image": "assets/images/tft-android.WEBP",
+    "cover": "assets/images/tft-android.WEBP",
+    "status": "ĐANG HOẠT ĐỘNG",
+    "buttons": [
+      {
+        "label": "Link APK",
+        "url": "https://anotepad.com/notes/eadpme8h#",
+        "className": "install"
+      },
+      {
+        "label": "Lấy Key",
+        "url": "https://link4sub.com/3uq92tvx",
+        "className": "key"
+      }
+    ]
+  }
+];
+
+document.addEventListener("DOMContentLoaded", () => {
+  const make = (tag, cls, value) => {
+    const el = document.createElement(tag);
+    if (cls) el.className = cls;
+    if (value !== undefined) el.textContent = value;
+    return el;
+  };
+  function render(list, items) {
+    const fragment = document.createDocumentFragment();
+    items.forEach(item => {
+      const card = make("article", "game-card");
+      card.dataset.category = item.category || "android";
+      const imageBox = make("div", "image-box");
+      if (item.image) {
+        const image = make("img");
+        image.src = item.image; image.alt = item.name || "MONTER"; image.loading = "lazy";
+        image.addEventListener("error", () => { imageBox.classList.add("image-missing"); image.remove(); }, {once:true});
+        imageBox.append(image);
+      } else imageBox.classList.add("image-missing");
+      const body = make("div", "game-card-body");
+      const titleRow = make("div", "game-title-row");
+      titleRow.append(make("h3", "", item.name || "Game"));
+      titleRow.append(make("span", "status", item.status || "ĐANG HOẠT ĐỘNG"));
+      body.append(titleRow);
+      if (item.description) body.append(make("p", "game-description", item.description));
+      const buttons = make("div", "buttons");
+      (item.buttons || []).filter(b => ["install","key"].includes(b.className)).forEach(b => {
+        if (b.url) {
+          const a = make("a", b.className, b.label);
+          a.href=b.url; a.target="_blank"; a.rel="noopener noreferrer"; buttons.append(a);
+        }
+      });
+      if (!buttons.children.length && item.status === "CHỜ CẬP NHẬT LINK")
+        buttons.append(make("span", "android-pending", "Đang cập nhật liên kết tải"));
+      if (buttons.children.length) body.append(buttons);
+      card.append(imageBox, body); fragment.append(card);
+    });
+    list.replaceChildren(fragment);
+  }
+
+  const iosList = document.querySelector("#iosGameList");
+  const androidList = document.querySelector("#androidGameList");
+  render(iosList, window.MONTER_IOS_GAMES);
+  render(androidList, window.MONTER_ANDROID_GAMES);
+
+  function filterIOS(category, button) {
+    iosList.querySelectorAll(".game-card").forEach(card => {
+      card.hidden = card.dataset.category !== category;
+    });
+    document.querySelectorAll("[data-ios-category]").forEach(tab => tab.classList.toggle("active", tab === button));
+  }
+  document.querySelectorAll("[data-ios-category]").forEach(button =>
+    button.addEventListener("click", () => filterIOS(button.dataset.iosCategory, button)));
+  filterIOS("pubg", document.querySelector('[data-ios-category="pubg"]'));
+
+  const pages = {
+    home: document.querySelector("#platformHome"),
+    ios: document.querySelector("#iosPage"),
+    android: document.querySelector("#androidPage")
+  };
+  function showPage(name) {
+    Object.entries(pages).forEach(([key, el]) => { el.hidden = key !== name; });
+    history.replaceState(null, "", location.pathname + location.search + (name === "home" ? "" : "#" + name));
+    window.scrollTo({top:0, behavior:"smooth"});
+  }
+  document.querySelectorAll("[data-open-platform]").forEach(b => b.addEventListener("click", () => showPage(b.dataset.openPlatform)));
+  document.querySelectorAll("[data-back-home]").forEach(b => b.addEventListener("click", () => showPage("home")));
+  showPage(location.hash === "#ios" ? "ios" : location.hash === "#android" ? "android" : "home");
+
+  const popup = document.querySelector("#telegramPopup");
+  const confirm = document.querySelector("#confirmEnter");
+  const storageKey = "monter_telegram_popup_confirmed";
+  let confirmed = false;
+  try { confirmed = sessionStorage.getItem(storageKey) === "1"; } catch (_) {}
+  if (confirmed) popup?.classList.add("hidden");
+  confirm?.addEventListener("click", () => {
+    showPage("home");
+    popup?.classList.add("hidden");
+    try { sessionStorage.setItem(storageKey, "1"); } catch (_) {}
+  });
+
+  const music = document.querySelector("#backgroundMusic");
+  const musicButton = document.querySelector("#musicToggle");
+  musicButton?.addEventListener("click", async () => {
+    if (!music) return;
+    const label = musicButton.querySelector("span");
+    if (music.paused) {
+      try { await music.play(); musicButton.classList.add("playing"); musicButton.setAttribute("aria-pressed","true"); if(label) label.textContent="ĐANG PHÁT"; }
+      catch (_) { if(label) label.textContent="CHẠM ĐỂ PHÁT"; }
+    } else {
+      music.pause(); musicButton.classList.remove("playing"); musicButton.setAttribute("aria-pressed","false"); if(label) label.textContent="NHẠC NỀN";
+    }
+  });
+});

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#05090d">
+  <meta name="description" content="MONTER - Hack Game iOS và Android">
+  <title>MONTER</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="popup" id="telegramPopup" role="dialog" aria-modal="true" aria-labelledby="popupTitle">
+    <div class="popup-card">
+      <div class="popup-mark">M</div>
+      <span class="eyebrow">MONTER COMMUNITY</span>
+      <h2 id="popupTitle">KẾT NỐI VỚI MONTER</h2>
+      <p class="popup-copy">Tham gia các kênh Telegram để nhận thông báo cập nhật mới nhất.</p>
+      <div class="popup-links">
+        <a href="https://t.me/monterhax" target="_blank" rel="noopener noreferrer">Telegram chính <span>📣</span></a>
+        <a href="https://t.me/montercheat" target="_blank" rel="noopener noreferrer">Telegram phụ <span>📣</span></a>
+        <a href="https://t.me/MTPUBGiOS" target="_blank" rel="noopener noreferrer">Telegram phụ 2 <span>📣</span></a>
+      </div>
+      <button class="confirm-button" id="confirmEnter" type="button">XÁC NHẬN VÀO WEBSITE</button>
+      <p class="popup-foot">WELCOME TO MONTER</p>
+    </div>
+  </div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="MONTER trang chủ"><span class="brand-symbol">M</span><span>MONTER</span></a>
+    <span class="header-caption">ĐANG HOẠT ĐỘNG <i></i></span>
+  </header>
+
+  <main>
+    <section class="hero-banner" aria-label="MONTER Gaming banner">
+      <div class="banner-grid" aria-hidden="true"></div>
+      <div class="banner-glow" aria-hidden="true"></div>
+      <div class="banner-copy">
+        <span class="banner-kicker"><i></i> Chào Mừng Bạn Đến Với Website MONTER</span>
+        <div class="banner-wordmark">MONTER<span>.</span></div>
+        <div class="banner-subtitle">PUBG MOBILE <b>×</b> LIÊN QUÂN <b>×</b> FREE FIRE <b>×</b> GAME KHÁC</div>
+        <div class="banner-caption">Tải Xuống <span>|</span> Key Free</div>
+      </div>
+      <div class="banner-art" aria-hidden="true">
+        <div class="banner-orbit orbit-one"></div>
+        <div class="banner-orbit orbit-two"></div>
+        <div class="banner-core">M</div>
+        <span class="banner-chip chip-top">MONTER </span>
+        <span class="banner-chip chip-bottom">MONTER PUBG</span>
+      </div>
+      <div class="banner-edge" aria-hidden="true"></div>
+    </section>
+
+
+    <section id="platformHome" class="platform-home">
+      <div class="platform-intro">
+        <span class="eyebrow">CHỌN NỀN TẢNG CỦA BẠN</span>
+        <h2>GAME <span>MODS</span></h2>
+        <p>Chọn hệ điều hành để xem danh sách game tương ứng.</p>
+      </div>
+      <div class="platform-choices">
+        <button class="platform-choice" type="button" data-open-platform="ios">
+          <span class="platform-icon"></span>
+          <span class="platform-copy"><strong>HACK GAME iOS</strong><small>Game dành cho iPhone &amp; iPad</small></span>
+          <span class="platform-arrow">→</span>
+        </button>
+        <button class="platform-choice" type="button" data-open-platform="android">
+          <span class="platform-icon android-icon">A</span>
+          <span class="platform-copy"><strong>HACK GAME ANDROID</strong><small>Game dành cho thiết bị Android</small></span>
+          <span class="platform-arrow">→</span>
+        </button>
+      </div>
+    </section>
+
+    <section id="iosPage" class="platform-page" hidden>
+      <button class="back-home" type="button" data-back-home>← TRANG CHỦ</button>
+      <div class="section-heading platform-heading">
+        <div><span class="eyebrow">DANH SÁCH DÀNH CHO IPHONE &amp; IPAD</span><h2>HACK GAME <span>iOS</span></h2></div>
+        <span class="section-count">iOS</span>
+      </div>
+      <nav class="game-tabs ios-tabs" aria-label="Danh mục game iOS">
+        <button class="game-tab active" type="button" data-ios-category="pubg"><span class="tab-name">PUBG MOBILE</span></button>
+        <button class="game-tab" type="button" data-ios-category="lqm"><span class="tab-name">LIÊN QUÂN</span></button>
+        <button class="game-tab" type="button" data-ios-category="ff"><span class="tab-name">FREE FIRE</span></button>
+        <button class="game-tab" type="button" data-ios-category="other"><span class="tab-name">GAME KHÁC</span></button>
+      </nav>
+      <div id="iosGameList" class="game-list"></div>
+    </section>
+
+    <section id="androidPage" class="platform-page" hidden>
+      <button class="back-home" type="button" data-back-home>← TRANG CHỦ</button>
+      <div class="section-heading platform-heading">
+        <div><span class="eyebrow">DANH SÁCH DÀNH CHO ANDROID</span><h2>HACK GAME <span>ANDROID</span></h2></div>
+        <span class="section-count">ANDROID</span>
+      </div>
+      <div id="androidGameList" class="game-list"></div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="#top">MONTER<span>.</span></a>
+    <p>PUBG MOBILE &nbsp; / &nbsp; LIÊN QUÂN MOBILE &nbsp; / &nbsp; FREE FIRE &nbsp; / &nbsp; GAME KHÁC</p>
+    <div class="footer-links">
+      <a href="https://t.me/monterhax" target="_blank" rel="noopener noreferrer">Telegram</a>
+      <a href="https://t.me/montercheat" target="_blank" rel="noopener noreferrer">Telegram phụ</a>
+      <a href="https://t.me/MTPUBGiOS" target="_blank" rel="noopener noreferrer">Telegram phụ 2</a>
+    </div>
+    <small>© 2026 MONTER. ALL RIGHTS RESERVED.</small>
+  </footer>
+
+  <div class="music-control">
+    <button id="musicToggle" type="button" aria-label="Bật hoặc tắt nhạc" aria-pressed="false">♫ <span>NHẠC NỀN</span></button>
+  </div>
+  <audio id="backgroundMusic" src="assets/audio/nhac-nen.mp3" preload="none" loop></audio>
+
+  <script src="games.js"></script>
+</body>
+</html>
