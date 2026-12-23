@@ -312,7 +312,7 @@ window.MONTER_IOS_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Ffyhqllhp6666.plist%3Fv%3Df7a64ccda2a1c739",
+        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Ffyhqllhp6666.plist%3Fv%3D5738a0d35671cc43",
         "className": "install"
       },
       {
