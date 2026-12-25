@@ -266,7 +266,7 @@ window.MONTER_IOS_GAMES = [
     "buttons": [
       {
         "label": "Link Tải TiPA",
-        "url": "https://drive.google.com/file/d/1Y8bB2xMA-BT9subckNs9TqK6CpjTy1Zo/view?usp=drivesdk",
+        "url": "https://drive.google.com/file/d/1f1pLZT0gztzIXKMX3vMbGipTqeAAbp5r/view?usp=drivesdk",
         "className": "install"
       },
       {
@@ -289,7 +289,7 @@ window.MONTER_IOS_GAMES = [
     "buttons": [
       {
         "label": "Link Tải IPA",
-        "url": "https://drive.google.com/file/d/1p229QBX-IoOdp1baBrwwK4L0Ag4GpGem/view?usp=drivesdk",
+        "url": "https://drive.google.com/file/d/17uW6FXOWWFcNtn4w1To1opFx2cF1aRtt/view?usp=drivesdk",
         "className": "install"
       },
       {
