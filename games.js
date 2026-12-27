@@ -257,6 +257,29 @@ window.MONTER_IOS_GAMES = [
     "type": "game",
     "category": "ff",
     "group": "",
+    "name": "HUNTER Hack Free Fire",
+    "description": "Lưu Ý : GET KEY CHỌN CÁI NÀO CÓ [ FREE FIRE HUNTER ]\n    Hỗ Trợ All iOS",
+    "image": "assets/images/hunter-ios.JPG",
+    "cover": "assets/images/hunter-ios.JPG",
+    "icon": "",
+    "status": "ĐANG HOẠT ĐỘNG",
+    "buttons": [
+      {
+        "label": "Link Trực Tiếp",
+        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Faghpobup3333.plist%3Fv%3D76f15ad73cc82fc3",
+        "className": "install"
+      },
+      {
+        "label": "Lấy Key",
+        "url": "https://link4sub.com/tdycwra9",
+        "className": "key"
+      }
+    ]
+  },
+  {
+    "type": "game",
+    "category": "ff",
+    "group": "",
     "name": "TiPA Hack Free Fire",
     "description": "Lưu Ý : Yêu Cầu Thiết Bị Đã Jb RootHide\n    Khi Vào Ứng Dụng Chọn Mục KERNEL ( Ko Chọn Mục Khác )\n    Chỉ Sử Dụng Esp + Bullet , AimBot = Band",
     "image": "assets/images/freefire-tipa.jpg",
