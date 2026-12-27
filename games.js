@@ -540,7 +540,7 @@ window.MONTER_ANDROID_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://link4sub.com/3uq92tvx",
+        "url": "https://layma.net/kti0RSj4w",
         "className": "key"
       }
     ]
@@ -560,7 +560,7 @@ window.MONTER_ANDROID_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://link4sub.com/3uq92tvx",
+        "url": "https://layma.net/kti0RSj4w",
         "className": "key"
       }
     ]
@@ -580,7 +580,7 @@ window.MONTER_ANDROID_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://link4sub.com/3uq92tvx",
+        "url": "https://layma.net/kti0RSj4w",
         "className": "key"
       }
     ]
@@ -600,7 +600,7 @@ window.MONTER_ANDROID_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://link4sub.com/3uq92tvx",
+        "url": "https://layma.net/kti0RSj4w",
         "className": "key"
       }
     ]
