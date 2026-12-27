@@ -156,7 +156,7 @@ window.MONTER_IOS_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://link4sub.com/qzspt3wc",
+        "url": "https://layma.net/7g1rQrc1r",
         "className": "key"
       }
     ]
@@ -179,7 +179,7 @@ window.MONTER_IOS_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://link4sub.com/d78m4x5v",
+        "url": "https://layma.net/jDO9uoS39",
         "className": "key"
       }
     ]
@@ -202,7 +202,7 @@ window.MONTER_IOS_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://link4sub.com/ctgqt4td",
+        "url": "https://layma.net/vfQEEmGde",
         "className": "key"
       }
     ]
@@ -225,7 +225,7 @@ window.MONTER_IOS_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://link4sub.com/t78w2nqj",
+        "url": "https://layma.net/5gRCz7GGO",
         "className": "key"
       }
     ]
@@ -294,7 +294,7 @@ window.MONTER_IOS_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://link4sub.com/ccb7qsur",
+        "url": "https://layma.net/LkYftaKxv",
         "className": "key"
       }
     ]
@@ -317,7 +317,7 @@ window.MONTER_IOS_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://link4sub.com/ccb7qsur",
+        "url": "https://layma.net/LkYftaKxv",
         "className": "key"
       }
     ]
@@ -500,7 +500,7 @@ window.MONTER_ANDROID_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://link4sub.com/fxmg8wzw",
+        "url": "https://layma.net/TnwLk9Bam",
         "className": "key"
       }
     ]
@@ -520,7 +520,7 @@ window.MONTER_ANDROID_GAMES = [
       },
       {
         "label": "Lấy Key",
-        "url": "https://link4sub.com/xwpxstb9",
+        "url": "https://layma.net/U3Wv3fpjm",
         "className": "key"
       }
     ]
