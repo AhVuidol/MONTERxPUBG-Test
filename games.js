@@ -509,8 +509,8 @@ window.MONTER_ANDROID_GAMES = [
     "type": "game",
     "name": "Hack Pubg Mobile Zolo 4.7",
     "description": "Lưu Ý : GET KEY CHỌN CÁI NÀO CÓ [ ZOLO ANDORID ]",
-    "image": "assets/images/zolo-adr.PNG",
-    "cover": "assets/images/zolo-adr.PNG",
+    "image": "assets/images/zoro-adr.PNG",
+    "cover": "assets/images/zoro-adr.PNG",
     "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
       {
