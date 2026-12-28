@@ -487,7 +487,7 @@ window.MONTER_IOS_GAMES = [
 window.MONTER_ANDROID_GAMES = [
   {
     "type": "game",
-    "name": "Hack Pubg Mobile 4.7",
+    "name": "Hack Pubg Mobile Red 4.7",
     "description": "Lưu Ý : Red Update Online",
     "image": "assets/images/pubg-red.JPG",
     "cover": "assets/images/pubg-red.JPG",
@@ -501,6 +501,26 @@ window.MONTER_ANDROID_GAMES = [
       {
         "label": "Lấy Key",
         "url": "https://layma.net/TnwLk9Bam",
+        "className": "key"
+      }
+    ]
+  },
+  {
+    "type": "game",
+    "name": "Hack Pubg Mobile Zolo 4.7",
+    "description": "Lưu Ý : GET KEY CHỌN CÁI NÀO CÓ [ ZOLO ANDORID ]",
+    "image": "assets/images/zolo-adr.PNG",
+    "cover": "assets/images/zolo-adr.PNG",
+    "status": "ĐANG HOẠT ĐỘNG",
+    "buttons": [
+      {
+        "label": "Link APK",
+        "url": "https://appinstall.cloud/package-cache/ki3nyi211111/a3rpahn-f4531-fast.apk?pcv=20260910-direct-cdn-v1&r2p=1",
+        "className": "install"
+      },
+      {
+        "label": "Lấy Key",
+        "url": "https://layma.net/XGaRJYvop",
         "className": "key"
       }
     ]
