@@ -609,8 +609,8 @@ window.MONTER_ANDROID_GAMES = [
     "type": "game",
     "name": "Hack Valorant Mobile",
     "description": "Lưu Ý : Chơi Only Esp",
-    "image": "assets/images/zoro-adr.PNG",
-    "cover": "assets/images/zoro-adr.PNG",
+    "image": "assets/images/valorant-adr.JPG",
+    "cover": "assets/images/valorant-adr.JPG",
     "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
       {
