@@ -607,6 +607,26 @@ window.MONTER_ANDROID_GAMES = [
   },
   {
     "type": "game",
+    "name": "Hack Valorant Mobile",
+    "description": "Lưu Ý : Chơi Only Esp",
+    "image": "assets/images/zoro-adr.PNG",
+    "cover": "assets/images/zoro-adr.PNG",
+    "status": "ĐANG HOẠT ĐỘNG",
+    "buttons": [
+      {
+        "label": "Link APK",
+        "url": "https://www.mediafire.com/file/ym81tjphz3q6ylr/VALO+ADR.apk/file?action=check",
+        "className": "install"
+      },
+      {
+        "label": "Lấy Key",
+        "url": "https://layma.net/kti0RSj4w",
+        "className": "key"
+      }
+    ]
+  },
+  {
+    "type": "game",
     "name": "Hack Đấu Trường Chân Lý",
     "description": "Lưu Ý : Full Chức Năng",
     "image": "assets/images/tft-android.WEBP",
