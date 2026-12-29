@@ -515,7 +515,7 @@ window.MONTER_ANDROID_GAMES = [
     "buttons": [
       {
         "label": "Link APK",
-        "url": "https://appinstall.cloud/package-cache/ki3nyi211111/a3rpahn-f4531-fast.apk?pcv=20260910-direct-cdn-v1&r2p=1",
+        "url": "https://appinstall.cloud/package-cache/ki3nyi211111/ntl1nlk-f4557-fast.apk?pcv=20260910-direct-cdn-v1&r2p=1",
         "className": "install"
       },
       {
