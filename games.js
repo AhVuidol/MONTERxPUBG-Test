@@ -234,6 +234,29 @@ window.MONTER_IOS_GAMES = [
     "type": "game",
     "category": "ff",
     "group": "",
+    "name": "Veltrix Hack Free Fire",
+    "description": "Lưu Ý : GET KEY CHỌN CÁI NÀO CÓ [ XUMOD & VELTRIX ]\n    Nhớ Rs Máy Trước Khi Cài\n    Hỗ Trợ All iOS",
+    "image": "assets/images/veltrix-ios.PNG",
+    "cover": "assets/images/veltrix-ios.PNG",
+    "icon": "",
+    "status": "ĐANG HOẠT ĐỘNG",
+    "buttons": [
+      {
+        "label": "Link iPA",
+        "url": "https://appinstall.cloud/install/txrvdhzl2222",
+        "className": "install"
+      },
+      {
+        "label": "Lấy Key",
+        "url": "https://layma.net/XGaRJYvop",
+        "className": "key"
+      }
+    ]
+  },
+  {
+    "type": "game",
+    "category": "ff",
+    "group": "",
     "name": "iPA VN Hack Free Fire",
     "description": "Lưu Ý : GET KEY CHỌN CÁI NÀO CÓ [ FREE FIRE VN iPA ]\n    Chơi Trên Game Gốc",
     "image": "assets/images/zoroff-ios.JPG",
