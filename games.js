@@ -220,7 +220,7 @@ window.MONTER_IOS_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "https://ipa.yong38.com/xs6uo44o",
+        "url": "itms-services://?action=download-manifest&url=https://ipa.yong38.com/manifests/2a26b519-2c70-4922-9446-8cdc6ee53a92.plist",
         "className": "install"
       },
       {
