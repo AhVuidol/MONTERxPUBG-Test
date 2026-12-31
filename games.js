@@ -13,7 +13,7 @@ window.MONTER_IOS_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Ffmdanift9999.plist%3Fv%3D842935d7f60cb2e3",
+        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Ffmdanift9999.plist%3Fv%3D724078e533519761",
         "className": "install"
       },
       {
@@ -36,7 +36,7 @@ window.MONTER_IOS_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fhecoiwc02222.plist%3Fv%3De7c22324b273f71a",
+        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fhecoiwc02222.plist%3Fv%3D94ba889a90c4311c",
         "className": "install"
       },
       {
@@ -59,7 +59,7 @@ window.MONTER_IOS_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Forcghgcr5555.plist%3Fv%3De4c9b8cf1bc9cad8",
+        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Forcghgcr5555.plist%3Fv%3D31931c1b23eb1233",
         "className": "install"
       },
       {
@@ -82,7 +82,7 @@ window.MONTER_IOS_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fjp2tnws33333.plist%3Fv%3D341984d6426a1208",
+        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fjp2tnws33333.plist%3Fv%3D71cfbc04f0abb1ff",
         "className": "install"
       },
       {
@@ -105,7 +105,7 @@ window.MONTER_IOS_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fhsd58s5r1111.plist%3Fv%3D61ceddd836f69599",
+        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fhsd58s5r1111.plist%3Fv%3D6241cd91ea8bd9f0",
         "className": "install"
       },
       {
@@ -128,7 +128,7 @@ window.MONTER_IOS_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2F17xw5r3p5555.plist%3Fv%3D644412a43e5369a5",
+        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2F17xw5r3p5555.plist%3Fv%3D0d07897ab97f8c42",
         "className": "install"
       },
       {
@@ -242,7 +242,7 @@ window.MONTER_IOS_GAMES = [
     "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
       {
-        "label": "Link iPA",
+        "label": "Link Trực Tiếp",
         "url": "https://appinstall.cloud/install/txrvdhzl2222",
         "className": "install"
       },
@@ -266,7 +266,7 @@ window.MONTER_IOS_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fiixa99l33333.plist%3Fv%3Df6b94074cea36190",
+        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fiixa99l33333.plist%3Fv%3Da49981d8178a4c3f",
         "className": "install"
       },
       {
@@ -289,7 +289,7 @@ window.MONTER_IOS_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Faghpobup3333.plist%3Fv%3D76f15ad73cc82fc3",
+        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Faghpobup3333.plist%3Fv%3Db76b88a954c10c20",
         "className": "install"
       },
       {
@@ -358,7 +358,7 @@ window.MONTER_IOS_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Ffyhqllhp6666.plist%3Fv%3D59ad0b5b5e2f9cce",
+        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Ffyhqllhp6666.plist%3Fv%3D5cac1f78f04f6184",
         "className": "install"
       },
       {
@@ -381,7 +381,7 @@ window.MONTER_IOS_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fiu0ehzi00000.plist%3Fv%3D83e33db4876abff9",
+        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fiu0ehzi00000.plist%3Fv%3D345e958b664640bb",
         "className": "install"
       },
       {
@@ -404,7 +404,7 @@ window.MONTER_IOS_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fan9warfu7777.plist%3Fv%3D4df8d5e94878e8dc",
+        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fan9warfu7777.plist%3Fv%3Ddf4b7556ff2fe970",
         "className": "install"
       },
       {
@@ -427,7 +427,7 @@ window.MONTER_IOS_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Ft7mhi0ja2222.plist%3Fv%3D87ba98106972af44",
+        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Ft7mhi0ja2222.plist%3Fv%3Da74d9b0f4a6fc10a",
         "className": "install"
       },
       {
@@ -450,7 +450,7 @@ window.MONTER_IOS_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fxupyac2z9999.plist%3Fv%3D9d86c71041e3891b",
+        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fxupyac2z9999.plist%3Fv%3D837e4dd6a64106d7",
         "className": "install"
       },
       {
@@ -496,7 +496,7 @@ window.MONTER_IOS_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2F6myarhw11111.plist%3Fv%3Da8aa3bc0a44dad71",
+        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2F6myarhw11111.plist%3Fv%3Dae03e5d05e1f9001",
         "className": "install"
       },
       {
