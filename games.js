@@ -20,6 +20,11 @@ window.MONTER_IOS_GAMES = [
         "label": "Lấy Key",
         "url": "https://layma.net/XGaRJYvop",
         "className": "key"
+      },
+        {
+        "label": "Link iPA",
+        "url": "https://appinstall.cloud/package-cache/fmdanift9999/bwyiycs-f4424-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
+        "className": "install"
       }
     ]
   },
@@ -43,6 +48,11 @@ window.MONTER_IOS_GAMES = [
         "label": "Lấy Key",
         "url": "https://link4sub.com/mm5wxrzy",
         "className": "key"
+      },
+      {
+        "label": "Link iPA",
+        "url": "https://appinstall.cloud/package-cache/hecoiwc02222/hv4bpwu-f4429-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
+        "className": "install"
       }
     ]
   },
@@ -66,6 +76,11 @@ window.MONTER_IOS_GAMES = [
         "label": "Lấy Key",
         "url": "https://layma.net/XGaRJYvop",
         "className": "key"
+        },
+      {
+        "label": "Link iPA",
+        "url": "https://appinstall.cloud/package-cache/orcghgcr5555/ar06jkz-f4496-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
+        "className": "install"
       }
     ]
   },
@@ -89,6 +104,11 @@ window.MONTER_IOS_GAMES = [
         "label": "Lấy Key",
         "url": "https://layma.net/XGaRJYvop",
         "className": "key"
+        },
+      {
+        "label": "Link iPA",
+        "url": "https://appinstall.cloud/package-cache/jp2tnws33333/bmzhhpc-f4428-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
+        "className": "install"
       }
     ]
   },
@@ -112,6 +132,11 @@ window.MONTER_IOS_GAMES = [
         "label": "Lấy Key",
         "url": "https://layma.net/XGaRJYvop",
         "className": "key"
+        },
+      {
+        "label": "Link iPA",
+        "url": "https://appinstall.cloud/package-cache/hsd58s5r1111/4aabkth-f4117-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
+        "className": "install"
       }
     ]
   },
@@ -135,6 +160,11 @@ window.MONTER_IOS_GAMES = [
         "label": "Lấy Key",
         "url": "https://layma.net/XGaRJYvop",
         "className": "key"
+        },
+      {
+        "label": "Link iPA",
+        "url": "https://appinstall.cloud/package-cache/17xw5r3p5555/axoje3n-f4417-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
+        "className": "install"
       }
     ]
   },
@@ -365,6 +395,11 @@ window.MONTER_IOS_GAMES = [
         "label": "Lấy Key",
         "url": "https://layma.net/XGaRJYvop",
         "className": "key"
+        },
+      {
+        "label": "Link iPA",
+        "url": "https://appinstall.cloud/package-cache/fyhqllhp6666/mopicqk-f4606-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
+        "className": "install"
       }
     ]
   },
@@ -388,6 +423,11 @@ window.MONTER_IOS_GAMES = [
         "label": "Lấy Key",
         "url": "https://layma.net/XGaRJYvop",
         "className": "key"
+        },
+      {
+        "label": "Link iPA",
+        "url": "https://appinstall.cloud/package-cache/iu0ehzi00000/johp0tr-f4607-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
+        "className": "install"
       }
     ]
   },
@@ -411,6 +451,11 @@ window.MONTER_IOS_GAMES = [
         "label": "Lấy Key",
         "url": "https://layma.net/XGaRJYvop",
         "className": "key"
+        },
+      {
+        "label": "Link iPA",
+        "url": "https://appinstall.cloud/package-cache/an9warfu7777/sb9xtr1-f4361-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
+        "className": "install"
       }
     ]
   },
@@ -434,6 +479,11 @@ window.MONTER_IOS_GAMES = [
         "label": "Lấy Key",
         "url": "https://layma.net/XGaRJYvop",
         "className": "key"
+        },
+      {
+        "label": "Link iPA",
+        "url": "https://appinstall.cloud/package-cache/t7mhi0ja2222/cq2kysh-f4391-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
+        "className": "install"
       }
     ]
   },
@@ -457,6 +507,11 @@ window.MONTER_IOS_GAMES = [
         "label": "Lấy Key",
         "url": "https://layma.net/XGaRJYvop",
         "className": "key"
+        },
+      {
+        "label": "Link iPA",
+        "url": "https://appinstall.cloud/package-cache/xupyac2z9999/z2atxhk-f4304-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
+        "className": "install"
       }
     ]
   },
@@ -503,6 +558,11 @@ window.MONTER_IOS_GAMES = [
         "label": "Lấy Key",
         "url": "https://layma.net/XGaRJYvop",
         "className": "key"
+        },
+      {
+        "label": "Link iPA",
+        "url": "https://appinstall.cloud/package-cache/6myarhw11111/rygkomf-f4392-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
+        "className": "install"
       }
     ]
   }
