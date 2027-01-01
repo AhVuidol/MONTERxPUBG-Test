@@ -295,8 +295,8 @@ window.MONTER_IOS_GAMES = [
     "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
       {
-        "label": "Link Trực Tiếp",
-        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fiixa99l33333.plist%3Fv%3Da49981d8178a4c3f",
+        "label": "Link iPA",
+        "url": "https://appinstall.cloud/package-cache/iixa99l33333/fkpt1i4-f4616-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
         "className": "install"
       },
       {
