@@ -287,6 +287,29 @@ window.MONTER_IOS_GAMES = [
     "type": "game",
     "category": "ff",
     "group": "",
+    "name": "TC iPA Hack Free Fire",
+    "description": "Lưu Ý : Hỗ Trợ iOS 27.0 - 27.2.1",
+    "image": "assets/images/fftc-ios.JPG",
+    "cover": "assets/images/fftc-ios.JPG",
+    "icon": "",
+    "status": "ĐANG HOẠT ĐỘNG",
+    "buttons": [
+      {
+        "label": "Link iPA",
+        "url": "https://drive.google.com/drive/folders/1RHKbsUnNySVscbe3TAV7ZmK3Wm0iQpzN",
+        "className": "install"
+      },
+      {
+        "label": "Lấy Key",
+        "url": "https://layma.net/LkYftaKxv",
+        "className": "key"
+      }
+    ]
+  },
+  {
+    "type": "game",
+    "category": "ff",
+    "group": "",
     "name": "iPA VN Hack Free Fire",
     "description": "Lưu Ý : GET KEY CHỌN CÁI NÀO CÓ [ FREE FIRE VN iPA ]\n    Chơi Trên Game Gốc",
     "image": "assets/images/zoroff-ios.JPG",
