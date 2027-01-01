@@ -242,8 +242,8 @@ window.MONTER_IOS_GAMES = [
     "status": "ĐANG HOẠT ĐỘNG",
     "buttons": [
       {
-        "label": "Link Trực Tiếp",
-        "url": "https://appinstall.cloud/install/txrvdhzl2222",
+        "label": "Link iPA",
+        "url": "https://appinstall.cloud/package-cache/txrvdhzl2222/nahyccp-f4612-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
         "className": "install"
       },
       {
