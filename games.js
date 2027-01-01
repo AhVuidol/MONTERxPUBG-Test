@@ -319,7 +319,7 @@ window.MONTER_IOS_GAMES = [
     "buttons": [
       {
         "label": "Link iPA",
-        "url": "https://appinstall.cloud/package-cache/iixa99l33333/fkpt1i4-f4616-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
+        "url": "https://appinstall.cloud/package-cache/iixa99l33333/zouflve-f4651-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
         "className": "install"
       },
       {
