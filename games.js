@@ -170,6 +170,34 @@ window.MONTER_IOS_GAMES = [
   },
   {
     "type": "game",
+    "category": "pubg",
+    "group": "",
+    "name": "Hack Pubg 4.7",
+    "description": "Lưu Ý : GET KEY CHỌN CÁI NÀO CÓ [ IPA.XUMOD.VN ]\n    Mod Full Skin Safe",
+    "image": "assets/images/mtpubg-ios.PNG",
+    "cover": "assets/images/mtpubg-ios.PNG",
+    "icon": "",
+    "status": "ĐANG HOẠT ĐỘNG",
+    "buttons": [
+      {
+        "label": "Link Trực Tiếp",
+        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Fvl61okx00000.plist%3Fv%3D032d3a33666e9775",
+        "className": "install"
+      },
+      {
+        "label": "Lấy Key",
+        "url": "https://layma.net/XGaRJYvop",
+        "className": "key"
+        },
+      {
+        "label": "Link iPA",
+        "url": "https://appinstall.cloud/package-cache/vl61okx00000/zgakt7b-f4663-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
+        "className": "install"
+      }
+    ]
+  },
+  {
+    "type": "game",
     "category": "lqm",
     "group": "",
     "name": "Hack Liên Quân Map",
@@ -274,6 +302,29 @@ window.MONTER_IOS_GAMES = [
       {
         "label": "Link iPA",
         "url": "https://appinstall.cloud/package-cache/txrvdhzl2222/nahyccp-f4612-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
+        "className": "install"
+      },
+      {
+        "label": "Lấy Key",
+        "url": "https://layma.net/XGaRJYvop",
+        "className": "key"
+      }
+    ]
+  },
+  {
+    "type": "game",
+    "category": "ff",
+    "group": "",
+    "name": "Solution Hack Free Fire",
+    "description": "Lưu Ý : GET KEY CHỌN CÁI NÀO CÓ [ free frie solution ]\n    Hỗ Trợ All iOS",
+    "image": "assets/images/ffipa-ios.PNG",
+    "cover": "assets/images/ffipa-ios.PNG",
+    "icon": "",
+    "status": "ĐANG HOẠT ĐỘNG",
+    "buttons": [
+      {
+        "label": "Link Trực Tiếp",
+        "url": "https://cdat.fun/sign",
         "className": "install"
       },
       {
