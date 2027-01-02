@@ -13,7 +13,7 @@ window.MONTER_IOS_GAMES = [
     "buttons": [
       {
         "label": "Link Trực Tiếp",
-        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Ffmdanift9999.plist%3Fv%3D724078e533519761",
+        "url": "itms-services://?action=download-manifest&url=https%3A%2F%2Fappinstall.cloud%2Fplist%2Ffmdanift9999.plist%3Fv%3Dfb76edbcf242513d",
         "className": "install"
       },
       {
@@ -23,7 +23,7 @@ window.MONTER_IOS_GAMES = [
       },
         {
         "label": "Link iPA",
-        "url": "https://appinstall.cloud/package-cache/fmdanift9999/bwyiycs-f4424-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
+        "url": "https://appinstall.cloud/package-cache/fmdanift9999/mmbeoep-f4664-fast.ipa?pcv=20260910-direct-cdn-v1&r2p=1",
         "className": "install"
       }
     ]
